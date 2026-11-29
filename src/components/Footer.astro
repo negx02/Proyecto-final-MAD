@@ -10,8 +10,9 @@ const asuntoBug = encodeURIComponent('Reporte de bug R6SDLE');
       <span>R6SDLE v2.4 | Servidores activos (UE Central)</span>
     </div>
 
-    <nav class="footer__enlaces" aria-label="Enlaces del pie de página">
+       <nav class="footer__enlaces" aria-label="Enlaces del pie de página">
       <a href="/privacidad">Política de privacidad</a>
+      <a href={`mailto:${correoEquipo}?subject=${asuntoBug}`}>Reportar bug</a>
     </nav>
 
     <div class="footer__legal">
