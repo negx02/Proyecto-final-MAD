@@ -3,7 +3,12 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 
-const { title, descripcion = 'Adivina los operadores de Rainbow Six Siege.' } = Astro.props;
+const {
+  title,
+  descripcion = 'Adivina los operadores de Rainbow Six Siege.',
+  subtitulo = 'Tactical Intel v2.4',
+  activo,
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -22,7 +27,7 @@ const { title, descripcion = 'Adivina los operadores de Rainbow Six Siege.' } = 
     <title>{title}</title>
   </head>
   <body>
-    <Header />
+    <Header subtitulo={subtitulo} activo={activo} />
     <slot />
     <Footer />
   </body>

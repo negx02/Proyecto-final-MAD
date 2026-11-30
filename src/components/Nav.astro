@@ -6,6 +6,7 @@ const enlaces = [
 
 
 const rutaActual = Astro.url.pathname.replace(/\/$/, '') || '/';
+const { activo } = Astro.props;
 ---
 
 <nav class="nav">
@@ -16,7 +17,7 @@ const rutaActual = Astro.url.pathname.replace(/\/$/, '') || '/';
         <a
           class="nav__enlace"
           href={enlace.href}
-          aria-current={rutaActual === enlace.href ? 'page' : undefined}
+          aria-current={(activo ?? rutaActual) === enlace.href ? 'page' : undefined}
         >
           {enlace.texto}
         </a>
