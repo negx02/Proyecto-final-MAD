@@ -1,5 +1,6 @@
 ---
 import Nav from './Nav.astro';
+const { subtitulo = 'Tactical Intel v2.4', activo } = Astro.props;
 ---
 
 <header class="header">
@@ -11,11 +12,11 @@ import Nav from './Nav.astro';
         <span class="marca-nombre">R6SDLE</span>
         <span class="marca-etiqueta">Esports Intel</span>
       </span>
-      <span class="marca-subtitulo">Tactical Intel v2.4</span>
+      <span class="marca-subtitulo">{subtitulo}</span>
     </span>
   </a></div>
     <div class="header__navegacion">
-      <Nav />
+      <Nav activo={activo} />
     </div>
   </div>
 </header>
