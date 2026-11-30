@@ -1,11 +1,24 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBar from '../components/SearchBar.astro';
 ---
 
 <BaseLayout title="R6SDLE | Modo clásico">
-  <main class="contenedor">
+  <main class="contenedor clasico">
     <p class="etiqueta-mono">Vista 2 · Modo clásico</p>
     <h1>Modo clásico</h1>
+    <SearchBar />
     <a href="/">Volver al menú principal</a>
   </main>
 </BaseLayout>
+
+<style>
+  .clasico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-6);
+    padding-block: var(--espacio-8);
+    text-align: center;
+  }
+</style>
