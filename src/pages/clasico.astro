@@ -7,9 +7,49 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   subtitulo="Tactical Protocol v2.4"
   activo="/clasico"
 >
-  <main class="contenedor">
-    <p class="etiqueta-mono">Vista 2 · Modo clásico</p>
-    <h1>Modo clásico</h1>
-    <a href="/">Volver al menú principal</a>
+  <main class="clasico">
+    <div class="clasico__hero"></div>
+    <div class="clasico__pistas"></div>
+    <div class="clasico__busqueda"></div>
+    <div class="clasico__matriz"></div>
+    <div class="clasico__resultado"></div>
+    <div class="clasico__telemetria"></div>
   </main>
 </BaseLayout>
+
+<style>
+  .clasico {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-6);
+    width: 100%;
+    max-width: var(--ancho-maximo);
+    margin-inline: auto;
+    padding-block: var(--espacio-8);
+    padding-inline: var(--espacio-6);
+  }
+
+  .clasico__hero {
+    min-height: 160px;
+  }
+
+  .clasico__pistas {
+    min-height: 120px;
+  }
+
+  .clasico__busqueda {
+    min-height: 56px;
+  }
+
+  .clasico__matriz {
+    min-height: 320px;
+  }
+
+  .clasico__resultado {
+    min-height: 64px;
+  }
+
+  .clasico__telemetria {
+    min-height: 120px;
+  }
+</style>
