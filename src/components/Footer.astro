@@ -1,11 +1,23 @@
 ---
+const correoEquipo = 'nodo1@gmail.com';
+const asuntoBug = encodeURIComponent('Reporte de bug R6SDLE');
 ---
 
 <footer class="footer">
   <div class="footer__contenido">
-    <div class="footer__estado"></div>
-    <div class="footer__enlaces"></div>
-    <div class="footer__legal"></div>
+    <div class="footer__estado">
+      <span class="footer__punto" aria-hidden="true"></span>
+      <span>R6SDLE v2.4 | Servidores activos (UE Central)</span>
+    </div>
+
+       <nav class="footer__enlaces" aria-label="Enlaces del pie de página">
+      <a href="/privacidad">Política de privacidad</a>
+      <a href={`mailto:${correoEquipo}?subject=${asuntoBug}`}>Reportar bug</a>
+    </nav>
+
+    <div class="footer__legal">
+      <span>No afiliado a Ubisoft. Rainbow Six es marca registrada.</span>
+    </div>
   </div>
 </footer>
 
@@ -26,6 +38,7 @@
     min-height: 44px;
     margin-inline: auto;
     padding-inline: var(--espacio-6);
+    padding-block: var(--espacio-3);
   }
 
   .footer__estado,
@@ -42,11 +55,61 @@
     color: var(--color-texto-tenue);
   }
 
+  .footer__estado {
+    gap: var(--espacio-2);
+  }
+
+  .footer__punto {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-cian);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--color-cian);
+  }
+
   .footer__enlaces {
     justify-content: center;
+    gap: var(--espacio-6);
+  }
+
+  .footer__enlaces a {
+    color: var(--color-texto-suave);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 3px;
+    transition: color 0.2s, text-decoration-color 0.2s;
+  }
+
+  .footer__enlaces a:hover,
+  .footer__enlaces a:focus-visible {
+    color: var(--color-naranja);
+    text-decoration-color: currentColor;
+  }
+
+  .footer__enlaces a:focus-visible {
+    outline: 2px solid var(--color-naranja);
+    outline-offset: 3px;
+    border-radius: var(--radio);
   }
 
   .footer__legal {
     justify-content: flex-end;
+    text-align: right;
+  }
+
+  @media (max-width: 720px) {
+    .footer__contenido {
+      flex-direction: column;
+      gap: var(--espacio-3);
+      text-align: center;
+    }
+
+    .footer__estado,
+    .footer__enlaces,
+    .footer__legal {
+      justify-content: center;
+      text-align: center;
+    }
   }
 </style>
