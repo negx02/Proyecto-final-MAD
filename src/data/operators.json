@@ -1,0 +1,2461 @@
+[
+  {
+    "id": "ash",
+    "alias": "Ash",
+    "nombreReal": "Eliza Cohen",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Israel",
+    "lugarNacimiento": "Jerusalem, Israel",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Breach",
+      "Front Line"
+    ],
+    "gadgetPrimario": "Breaching Round",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "G36C",
+      "R4-C"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "M45 MEUSOC"
+    ],
+    "imagen": "/images/operators/ash.png"
+  },
+  {
+    "id": "blitz",
+    "alias": "Blitz",
+    "nombreReal": "Elias Kötz",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Viperstrike",
+    "pais": "Alemania",
+    "lugarNacimiento": "Bremen, Germany",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "G52-Tactical Shield",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Breach Charge"
+    ],
+    "armasPrimarias": [
+      "G52-Tactical Shield"
+    ],
+    "armasSecundarias": [
+      "P12"
+    ],
+    "imagen": "/images/operators/blitz.png"
+  },
+  {
+    "id": "fuze",
+    "alias": "Fuze",
+    "nombreReal": "Shuhrat Kessikbayev",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Uzbekistán",
+    "lugarNacimiento": "Samarkand, Uzbekistan",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Cluster Charge",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Hard Breach Charge",
+      "Smoke Grenade"
+    ],
+    "armasPrimarias": [
+      "AK-12",
+      "6P41",
+      "Ballistic Shield"
+    ],
+    "armasSecundarias": [
+      "PMM",
+      "GSh-18"
+    ],
+    "imagen": "/images/operators/fuze.png"
+  },
+  {
+    "id": "glaz",
+    "alias": "Glaz",
+    "nombreReal": "Timur Glazkov",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Ghosteyes",
+    "pais": "Rusia",
+    "lugarNacimiento": "Vladivostok, Russia",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Flip Sight",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Frag Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "OTs-03"
+    ],
+    "armasSecundarias": [
+      "PMM",
+      "Gonne-6",
+      "Bearing 9"
+    ],
+    "imagen": "/images/operators/glaz.png"
+  },
+  {
+    "id": "iq",
+    "alias": "IQ",
+    "nombreReal": "Monika Weiss",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Nighthaven",
+    "pais": "Alemania",
+    "lugarNacimiento": "Leipzig, Germany",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Electronics Detector",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Frag Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "AUG A2",
+      "552 Commando",
+      "G8A1"
+    ],
+    "armasSecundarias": [
+      "P12"
+    ],
+    "imagen": "/images/operators/iq.png"
+  },
+  {
+    "id": "montagne",
+    "alias": "Montagne",
+    "nombreReal": "Gilles Touré",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Wolfguard",
+    "pais": "Francia",
+    "lugarNacimiento": "Bordeaux, France",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Le Roc Shield",
+    "gadgetsSecundarios": [
+      "Hard Breach Charge",
+      "Smoke Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "LE ROC SHIELD"
+    ],
+    "armasSecundarias": [
+      "P9",
+      "LFP586"
+    ],
+    "imagen": "/images/operators/montagne.png"
+  },
+  {
+    "id": "sledge",
+    "alias": "Sledge",
+    "nombreReal": "Seamus Cowden",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Reino Unido",
+    "lugarNacimiento": "John O’Groats, Scotland",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Breach",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Breaching Hammer",
+    "gadgetsSecundarios": [
+      "Frag Grenade",
+      "Stun Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "L85A2",
+      "M590A1"
+    ],
+    "armasSecundarias": [
+      "P226 Mk 25",
+      "Reaper MK2"
+    ],
+    "imagen": "/images/operators/sledge.png"
+  },
+  {
+    "id": "thatcher",
+    "alias": "Thatcher",
+    "nombreReal": "Mike Baker",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Viperstrike",
+    "pais": "Reino Unido",
+    "lugarNacimiento": "Bideford, England",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Gadget",
+      "Support"
+    ],
+    "gadgetPrimario": "E.G.S. Disruptor (Electronic Gear Scanner Disruptor)",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "AR33",
+      "L85A2",
+      "M590A1",
+      "PMR90A2"
+    ],
+    "armasSecundarias": [
+      "P226 Mk 25"
+    ],
+    "imagen": "/images/operators/thatcher.png"
+  },
+  {
+    "id": "thermite",
+    "alias": "Thermite",
+    "nombreReal": "Jordan Trace",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Plano, Texas",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Breach",
+      "Support"
+    ],
+    "gadgetPrimario": "Exothermic Charge",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Stun Grenade"
+    ],
+    "armasPrimarias": [
+      "556xi",
+      "M1014"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "M45 MEUSOC",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/thermite.png"
+  },
+  {
+    "id": "twitch",
+    "alias": "Twitch",
+    "nombreReal": "Emmanuelle Pichon",
+    "bando": "atacante",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Wolfguard",
+    "pais": "Francia",
+    "lugarNacimiento": "Nancy, France",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "Shock Drone",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "F2",
+      "417",
+      "SG-CQB"
+    ],
+    "armasSecundarias": [
+      "P9",
+      "LFP586"
+    ],
+    "imagen": "/images/operators/twitch.png"
+  },
+  {
+    "id": "blackbeard",
+    "alias": "Blackbeard",
+    "nombreReal": "Craig Jenson",
+    "bando": "atacante",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S2",
+    "unidad": "Redhammer",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Bellevue, Washington",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Breach",
+      "Front Line"
+    ],
+    "gadgetPrimario": "H.U.L.L. Adaptable Shield",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Frag Grenade"
+    ],
+    "armasPrimarias": [
+      "Mk17 CQB",
+      "SR-25"
+    ],
+    "armasSecundarias": [],
+    "imagen": "/images/operators/blackbeard.png"
+  },
+  {
+    "id": "buck",
+    "alias": "Buck",
+    "nombreReal": "Sebastien Côté",
+    "bando": "atacante",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S1",
+    "unidad": "Redhammer",
+    "pais": "Canadá",
+    "lugarNacimiento": "Montreal, QC",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Breach",
+      "Support"
+    ],
+    "gadgetPrimario": "Skeleton Key",
+    "gadgetsSecundarios": [
+      "Stun Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "C8-SFW",
+      "CAMRS"
+    ],
+    "armasSecundarias": [
+      "Mk1 9mm"
+    ],
+    "imagen": "/images/operators/buck.png"
+  },
+  {
+    "id": "capitao",
+    "alias": "Capitão",
+    "nombreReal": "Vicente Souza",
+    "bando": "atacante",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S3",
+    "unidad": "Viperstrike",
+    "pais": "Brasil",
+    "lugarNacimiento": "Rio de Janeiro, Brazil (Nova Iguaçu)",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Tactical Crossbow",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Hard Breach Charge",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "M249",
+      "PARA-308",
+      "PMR90A2"
+    ],
+    "armasSecundarias": [
+      "Gonne-6",
+      "PRB92"
+    ],
+    "imagen": "/images/operators/capitao.png"
+  },
+  {
+    "id": "hibana",
+    "alias": "Hibana",
+    "nombreReal": "Yumiko Imagawa",
+    "bando": "atacante",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S4",
+    "unidad": "Viperstrike",
+    "pais": "Japón",
+    "lugarNacimiento": "Nagoya, Japan",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Breach",
+      "Front Line"
+    ],
+    "gadgetPrimario": "X-Kairos",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Stun Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "SuperNova",
+      "Type-89",
+      "PMR90A2"
+    ],
+    "armasSecundarias": [
+      "Bearing 9",
+      "P229"
+    ],
+    "imagen": "/images/operators/hibana.png"
+  },
+  {
+    "id": "dokkaebi",
+    "alias": "Dokkaebi",
+    "nombreReal": "Grace Nam",
+    "bando": "atacante",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S4",
+    "unidad": "Viperstrike",
+    "pais": "Corea del Sur",
+    "lugarNacimiento": "Seoul, South Korea",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Front Line"
+    ],
+    "gadgetPrimario": "Jegeo Payload",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Breach Charge"
+    ],
+    "armasPrimarias": [
+      "BOSG.12.2",
+      "Mk 14 EBR",
+      "XK23"
+    ],
+    "armasSecundarias": [
+      "C75 Auto",
+      "Gonne-6",
+      "SMG-12"
+    ],
+    "imagen": "/images/operators/dokkaebi.png"
+  },
+  {
+    "id": "jackal",
+    "alias": "Jackal",
+    "nombreReal": "Ryad Ramírez Al-Hassar",
+    "bando": "atacante",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S1",
+    "unidad": "Viperstrike",
+    "pais": "España",
+    "lugarNacimiento": "Ceuta, Spain",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Intel",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Eyenox Model III",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Smoke Grenade",
+      "Frag Grenade"
+    ],
+    "armasPrimarias": [
+      "C7E",
+      "PDW9",
+      "ITA12L"
+    ],
+    "armasSecundarias": [
+      "USP40",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/jackal.png"
+  },
+  {
+    "id": "ying",
+    "alias": "Ying",
+    "nombreReal": "Siu Mei Lin",
+    "bando": "atacante",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S3",
+    "unidad": "Wolfguard",
+    "pais": "China",
+    "lugarNacimiento": "Central District, Hong Kong, China",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Candela",
+    "gadgetsSecundarios": [
+      "Hard Breach Charge",
+      "Smoke Grenade"
+    ],
+    "armasPrimarias": [
+      "T-95 LSW",
+      "SIX12"
+    ],
+    "armasSecundarias": [
+      "Q-929",
+      "Reaper MK2"
+    ],
+    "imagen": "/images/operators/ying.png"
+  },
+  {
+    "id": "zofia",
+    "alias": "Zofia",
+    "nombreReal": "Zofia Bosak",
+    "bando": "atacante",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S4",
+    "unidad": "Ghosteyes",
+    "pais": "Polonia",
+    "lugarNacimiento": "Wrocław, Poland",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Breach",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "KS79 Lifeline",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Hard Breach Charge"
+    ],
+    "armasPrimarias": [
+      "LMG-E",
+      "M762"
+    ],
+    "armasSecundarias": [
+      "RG15"
+    ],
+    "imagen": "/images/operators/zofia.png"
+  },
+  {
+    "id": "finka",
+    "alias": "Finka",
+    "nombreReal": "Lera Melnikova",
+    "bando": "atacante",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S1",
+    "unidad": "Nighthaven",
+    "pais": "Bielorrusia",
+    "lugarNacimiento": "Gomel, Belarus",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Support"
+    ],
+    "gadgetPrimario": "Adrenal Surge",
+    "gadgetsSecundarios": [
+      "Frag Grenade",
+      "Smoke Grenade",
+      "Stun Grenade"
+    ],
+    "armasPrimarias": [
+      "6P41",
+      "SASG-12",
+      "Spear .308"
+    ],
+    "armasSecundarias": [
+      "GSh-18",
+      "PMM"
+    ],
+    "imagen": "/images/operators/finka.png"
+  },
+  {
+    "id": "lion",
+    "alias": "Lion",
+    "nombreReal": "Olivier Flament",
+    "bando": "atacante",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S1",
+    "unidad": "Wolfguard",
+    "pais": "Francia",
+    "lugarNacimiento": "Toulouse, France",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Intel",
+      "Map Control"
+    ],
+    "gadgetPrimario": "EE-ONE-D",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Frag Grenade",
+      "Stun Grenade"
+    ],
+    "armasPrimarias": [
+      "417",
+      "SG-CQB",
+      "V308"
+    ],
+    "armasSecundarias": [
+      "LFP586",
+      "P9"
+    ],
+    "imagen": "/images/operators/lion.png"
+  },
+  {
+    "id": "maverick",
+    "alias": "Maverick",
+    "nombreReal": "Erik Thorn",
+    "bando": "atacante",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S3",
+    "unidad": "Ghosteyes",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Boston, Massachusetts",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Breach",
+      "Front Line"
+    ],
+    "gadgetPrimario": "Breaching Torch",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Stun Grenade",
+      "Frag Grenade"
+    ],
+    "armasPrimarias": [
+      "AR-15.50",
+      "M4"
+    ],
+    "armasSecundarias": [
+      "1911 TACOPS",
+      "C75 Auto",
+      "Reaper MK2"
+    ],
+    "imagen": "/images/operators/maverick.png"
+  },
+  {
+    "id": "nomad",
+    "alias": "Nomad",
+    "nombreReal": "Sanaa El Maktoub",
+    "bando": "atacante",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S4",
+    "unidad": "Wolfguard",
+    "pais": "Marruecos",
+    "lugarNacimiento": "Marrakesh, Morocco",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Airjab Launcher",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Stun Grenade"
+    ],
+    "armasPrimarias": [
+      "AK-74M",
+      "ARX200"
+    ],
+    "armasSecundarias": [
+      "PRB92",
+      ".44 MAG SEMI-AUTO"
+    ],
+    "imagen": "/images/operators/nomad.png"
+  },
+  {
+    "id": "amaru",
+    "alias": "Amaru",
+    "nombreReal": "Azucena Rocío Quispe",
+    "bando": "atacante",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S3",
+    "unidad": "Redhammer",
+    "pais": "Perú",
+    "lugarNacimiento": "Cojata, Peru",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Garra Hook",
+    "gadgetsSecundarios": [
+      "Stun Grenade",
+      "Hard Breach Charge"
+    ],
+    "armasPrimarias": [
+      "G8A1",
+      "SuperNova"
+    ],
+    "armasSecundarias": [
+      "Gonne-6",
+      "SMG-11",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/amaru.png"
+  },
+  {
+    "id": "gridlock",
+    "alias": "Gridlock",
+    "nombreReal": "Tori Tallyo Fairous",
+    "bando": "atacante",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S1",
+    "unidad": "Redhammer",
+    "pais": "Australia",
+    "lugarNacimiento": "Longreach, Central Queensland, Australia",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Support",
+      "Map Control"
+    ],
+    "gadgetPrimario": "Trax Stingers",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Frag Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "F90",
+      "M249 SAW"
+    ],
+    "armasSecundarias": [
+      "Super Shorty",
+      "SDP 9mm"
+    ],
+    "imagen": "/images/operators/gridlock.png"
+  },
+  {
+    "id": "kali",
+    "alias": "Kali",
+    "nombreReal": "Jaimini Kalimohan Shah",
+    "bando": "atacante",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S4",
+    "unidad": "Nighthaven",
+    "pais": "India",
+    "lugarNacimiento": "Amreli, India",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Support"
+    ],
+    "gadgetPrimario": "LV Explosive Lance",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Claymore",
+      "Smoke Grenade"
+    ],
+    "armasPrimarias": [
+      "CSRX 300"
+    ],
+    "armasSecundarias": [
+      "SPSMG9",
+      "C75 Auto",
+      "P226 Mk 25"
+    ],
+    "imagen": "/images/operators/kali.png"
+  },
+  {
+    "id": "nokk",
+    "alias": "Nøkk",
+    "nombreReal": "Clasificado",
+    "bando": "atacante",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S2",
+    "unidad": "Ghosteyes",
+    "pais": "Clasificado",
+    "lugarNacimiento": null,
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Map Control"
+    ],
+    "gadgetPrimario": "HEL Presence Reduction",
+    "gadgetsSecundarios": [
+      "Hard Breach Charge",
+      "Frag Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "FMG-9",
+      "SIX12 SD",
+      "PMR90A2"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "D-50"
+    ],
+    "imagen": "/images/operators/nokk.png"
+  },
+  {
+    "id": "ace",
+    "alias": "Ace",
+    "nombreReal": "Håvard Haugland",
+    "bando": "atacante",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S2",
+    "unidad": "Nighthaven",
+    "pais": "Noruega",
+    "lugarNacimiento": "Lærdalsøyri, Norway",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Breach",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "S.E.L.M.A. Aqua Breacher",
+    "gadgetsSecundarios": [
+      "Stun Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "AK-12",
+      "M1014"
+    ],
+    "armasSecundarias": [
+      "P9"
+    ],
+    "imagen": "/images/operators/ace.png"
+  },
+  {
+    "id": "iana",
+    "alias": "Iana",
+    "nombreReal": "Nienke Meijer",
+    "bando": "atacante",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S1",
+    "unidad": "Ghosteyes",
+    "pais": "Países Bajos",
+    "lugarNacimiento": "Katwijk, the Netherlands",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Front Line",
+      "Intel"
+    ],
+    "gadgetPrimario": "Gemini Replicator",
+    "gadgetsSecundarios": [
+      "Impact EMP Grenade",
+      "Smoke Grenade"
+    ],
+    "armasPrimarias": [
+      "ARX200",
+      "G36C"
+    ],
+    "armasSecundarias": [
+      "Gonne-6",
+      "Mk1 9mm"
+    ],
+    "imagen": "/images/operators/iana.png"
+  },
+  {
+    "id": "zero",
+    "alias": "Zero",
+    "nombreReal": "Samuel Leo Fisher",
+    "bando": "atacante",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S3",
+    "unidad": "Ghosteyes",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Baltimore, Maryland",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "Argus Launcher",
+    "gadgetsSecundarios": [
+      "Hard Breach Charge",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "MP7",
+      "SC3000K"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "Gonne-6"
+    ],
+    "imagen": "/images/operators/zero.png"
+  },
+  {
+    "id": "flores",
+    "alias": "Flores",
+    "nombreReal": "Santiago Miguel Lucero",
+    "bando": "atacante",
+    "anioLanzamiento": 2021,
+    "temporada": "Y6S1",
+    "unidad": "Ghosteyes",
+    "pais": "Argentina",
+    "lugarNacimiento": "Buenos Aires, Argentina",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "RCE-Ratero Charge",
+    "gadgetsSecundarios": [
+      "Stun Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "AR33",
+      "SR-25",
+      "T-95 LSW"
+    ],
+    "armasSecundarias": [
+      "GSh-18"
+    ],
+    "imagen": "/images/operators/flores.png"
+  },
+  {
+    "id": "osa",
+    "alias": "Osa",
+    "nombreReal": "Anja Katarina Janković",
+    "bando": "atacante",
+    "anioLanzamiento": 2021,
+    "temporada": "Y6S3",
+    "unidad": "Nighthaven",
+    "pais": "Croacia",
+    "lugarNacimiento": "Split, Croatia",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Support",
+      "Intel"
+    ],
+    "gadgetPrimario": "Talon-8 Clear Shield",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Frag Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "556xi",
+      "PDW9"
+    ],
+    "armasSecundarias": [
+      "PMM"
+    ],
+    "imagen": "/images/operators/osa.png"
+  },
+  {
+    "id": "grim",
+    "alias": "Grim",
+    "nombreReal": "Charlie Tho Keng Boon",
+    "bando": "atacante",
+    "anioLanzamiento": 2022,
+    "temporada": "Y7S3",
+    "unidad": "Nighthaven",
+    "pais": "Singapur",
+    "lugarNacimiento": "Jurong, Singapore",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Map Control",
+      "Front Line"
+    ],
+    "gadgetPrimario": "Kawan Hive Launcher",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Hard Breach Charge",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "552 Commando",
+      "SG-CQB"
+    ],
+    "armasSecundarias": [
+      "Bailiff 410",
+      "P229"
+    ],
+    "imagen": "/images/operators/grim.png"
+  },
+  {
+    "id": "sens",
+    "alias": "Sens",
+    "nombreReal": "Néon Ngoma Mutombo",
+    "bando": "atacante",
+    "anioLanzamiento": 2022,
+    "temporada": "Y7S2",
+    "unidad": "Wolfguard",
+    "pais": "Bélgica",
+    "lugarNacimiento": "Brussels, Belgium",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Support",
+      "Map Control"
+    ],
+    "gadgetPrimario": "R.O.U. Projector System",
+    "gadgetsSecundarios": [
+      "Claymore",
+      "Frag Grenade",
+      "Hard Breach Charge"
+    ],
+    "armasPrimarias": [
+      "417",
+      "POF9",
+      "XK23"
+    ],
+    "armasSecundarias": [
+      "SDP 9mm"
+    ],
+    "imagen": "/images/operators/sens.png"
+  },
+  {
+    "id": "brava",
+    "alias": "Brava",
+    "nombreReal": "Nayara Cardoso",
+    "bando": "atacante",
+    "anioLanzamiento": 2023,
+    "temporada": "Y8S1",
+    "unidad": "Viperstrike",
+    "pais": "Brasil",
+    "lugarNacimiento": "Curitiba, Brazil",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Kludge Drone",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Claymore"
+    ],
+    "armasPrimarias": [
+      "PARA-308",
+      "CAMRS"
+    ],
+    "armasSecundarias": [
+      "USP40",
+      "Super Shorty"
+    ],
+    "imagen": "/images/operators/brava.png"
+  },
+  {
+    "id": "ram",
+    "alias": "Ram",
+    "nombreReal": "Bo-Ram Choi",
+    "bando": "atacante",
+    "anioLanzamiento": 2023,
+    "temporada": "Y8S3",
+    "unidad": "Redhammer",
+    "pais": "Corea del Sur",
+    "lugarNacimiento": "Busan, South Korea",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Gadget",
+      "Breach"
+    ],
+    "gadgetPrimario": "Bu-Gi Auto Breacher",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Stun Grenade"
+    ],
+    "armasPrimarias": [
+      "LMG-E",
+      "R4-C"
+    ],
+    "armasSecundarias": [
+      "Mk1 9mm"
+    ],
+    "imagen": "/images/operators/ram.png"
+  },
+  {
+    "id": "deimos",
+    "alias": "Deimos",
+    "nombreReal": "Gerald Morris",
+    "bando": "atacante",
+    "anioLanzamiento": 2024,
+    "temporada": "Y9S1",
+    "unidad": "Sin escuadrón",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Birmingham, Alabama",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Intel",
+      "Map Control"
+    ],
+    "gadgetPrimario": "DeathMARK Tracker",
+    "gadgetsSecundarios": [
+      "Frag Grenade",
+      "Hard Breach Charge"
+    ],
+    "armasPrimarias": [
+      "AK-74M",
+      "M590A1"
+    ],
+    "armasSecundarias": [
+      ".44 VENDETTA"
+    ],
+    "imagen": "/images/operators/deimos.png"
+  },
+  {
+    "id": "striker",
+    "alias": "Striker",
+    "nombreReal": "Clasificado",
+    "bando": "atacante",
+    "anioLanzamiento": 2024,
+    "temporada": "Y9S2",
+    "unidad": "Sin escuadrón",
+    "pais": "Desconocido",
+    "lugarNacimiento": null,
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "Ninguno",
+    "gadgetsSecundarios": [
+      "Breach Charge",
+      "Claymore",
+      "Frag Grenade",
+      "Hard Breach Charge",
+      "Smoke Grenade",
+      "Stun Grenade",
+      "Impact EMP Grenade"
+    ],
+    "armasPrimarias": [
+      "M4",
+      "M249",
+      "SR-25"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/striker.png"
+  },
+  {
+    "id": "rauora",
+    "alias": "Rauora",
+    "nombreReal": "Hāpai Iwini",
+    "bando": "atacante",
+    "anioLanzamiento": 2025,
+    "temporada": "Y10S1",
+    "unidad": "Viperstrike",
+    "pais": "Nueva Zelanda",
+    "lugarNacimiento": "Christchurch, New Zealand",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support",
+      "Map Control"
+    ],
+    "gadgetPrimario": "D.O.M. Panel Launcher",
+    "gadgetsSecundarios": [
+      "Smoke Grenade",
+      "Breach Charge"
+    ],
+    "armasPrimarias": [
+      "417",
+      "M249",
+      "XK23"
+    ],
+    "armasSecundarias": [
+      "Reaper MK2",
+      "GSh-18"
+    ],
+    "imagen": "/images/operators/rauora.png"
+  },
+  {
+    "id": "solid-snake",
+    "alias": "Solid Snake",
+    "nombreReal": "Clasificado",
+    "bando": "atacante",
+    "anioLanzamiento": 2026,
+    "temporada": "Y11S1",
+    "unidad": "Sin escuadrón",
+    "pais": "Clasificado",
+    "lugarNacimiento": null,
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Front Line"
+    ],
+    "gadgetPrimario": "Soliton Radar Mk III",
+    "gadgetsSecundarios": [
+      "Frag Grenade",
+      "Stun Grenade",
+      "Impact EMP Grenade",
+      "Smoke Grenade",
+      "Breach Charge"
+    ],
+    "armasPrimarias": [
+      "F2",
+      "PMR90A2"
+    ],
+    "armasSecundarias": [
+      "TACIT .45"
+    ],
+    "imagen": "/images/operators/solid-snake.png"
+  },
+  {
+    "id": "bandit",
+    "alias": "Bandit",
+    "nombreReal": "Dominic Brunsmeier",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Wolfguard",
+    "pais": "Alemania",
+    "lugarNacimiento": "Berlin, Germany",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Anti-Entry",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Shock Wire",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "MP7",
+      "M870"
+    ],
+    "armasSecundarias": [
+      "P12",
+      "Keratos .357"
+    ],
+    "imagen": "/images/operators/bandit.png"
+  },
+  {
+    "id": "castle",
+    "alias": "Castle",
+    "nombreReal": "Miles Campbell",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Wolfguard",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Sherman Oaks, California",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Support"
+    ],
+    "gadgetPrimario": "Armor Panel",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Bulletproof Camera"
+    ],
+    "armasPrimarias": [
+      "UMP45",
+      "M1014"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "Super Shorty",
+      "M45 MEUSOC"
+    ],
+    "imagen": "/images/operators/castle.png"
+  },
+  {
+    "id": "doc",
+    "alias": "Doc",
+    "nombreReal": "Gustave Kateb",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Wolfguard",
+    "pais": "Francia",
+    "lugarNacimiento": "Paris, France",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "E-Heal Monitor",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Barbed Wire"
+    ],
+    "armasPrimarias": [
+      "MP5",
+      "P90",
+      "SG-CQB"
+    ],
+    "armasSecundarias": [
+      "P9",
+      "LFP586",
+      "Bailiff 410"
+    ],
+    "imagen": "/images/operators/doc.png"
+  },
+  {
+    "id": "jager",
+    "alias": "Jäger",
+    "nombreReal": "Marius Streicher",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Viperstrike",
+    "pais": "Alemania",
+    "lugarNacimiento": "Düsseldorf, Germany",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Anti-Gadget",
+      "Support"
+    ],
+    "gadgetPrimario": "Active Defense",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "M870",
+      "416-C Carbine",
+      "MBZ-19"
+    ],
+    "armasSecundarias": [
+      "P12",
+      "P-10C"
+    ],
+    "imagen": "/images/operators/jager.png"
+  },
+  {
+    "id": "kapkan",
+    "alias": "Kapkan",
+    "nombreReal": "Maxim Basuda",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Rusia",
+    "lugarNacimiento": "Kovrov, Russia",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Entry Denial Device",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Bulletproof Camera"
+    ],
+    "armasPrimarias": [
+      "9x19VSN",
+      "SASG-12"
+    ],
+    "armasSecundarias": [
+      "PMM",
+      "GSh-18"
+    ],
+    "imagen": "/images/operators/kapkan.png"
+  },
+  {
+    "id": "mute",
+    "alias": "Mute",
+    "nombreReal": "Mark R. Chandar",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Viperstrike",
+    "pais": "Reino Unido",
+    "lugarNacimiento": "York, England",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Signal Disruptor",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "MP5K",
+      "M590A1"
+    ],
+    "armasSecundarias": [
+      "P226 Mk 25",
+      "SMG-11"
+    ],
+    "imagen": "/images/operators/mute.png"
+  },
+  {
+    "id": "pulse",
+    "alias": "Pulse",
+    "nombreReal": "Jack Estrada",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Nighthaven",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Goldsboro, North Carolina",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Cardiac Sensor",
+    "gadgetsSecundarios": [
+      "Nitro Cell",
+      "Deployable Shield",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "UMP45",
+      "M1014"
+    ],
+    "armasSecundarias": [
+      "5.7 USG",
+      "M45 MEUSOC",
+      "Reaper MK2"
+    ],
+    "imagen": "/images/operators/pulse.png"
+  },
+  {
+    "id": "rook",
+    "alias": "Rook",
+    "nombreReal": "Julien Nizan",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Viperstrike",
+    "pais": "Francia",
+    "lugarNacimiento": "Tours, France",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "Armor Pack",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Impact Grenade",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "MP5",
+      "P90",
+      "SG-CQB"
+    ],
+    "armasSecundarias": [
+      "Reaper MK2",
+      "P9",
+      "LFP586"
+    ],
+    "imagen": "/images/operators/rook.png"
+  },
+  {
+    "id": "smoke",
+    "alias": "Smoke",
+    "nombreReal": "James Porter",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Nighthaven",
+    "pais": "Reino Unido",
+    "lugarNacimiento": "London, England (King's Cross)",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Remote Gas Grenade",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Proximity Alarm",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "M590A1",
+      "FMG-9"
+    ],
+    "armasSecundarias": [
+      "P226 Mk 25",
+      "SMG-11"
+    ],
+    "imagen": "/images/operators/smoke.png"
+  },
+  {
+    "id": "tachanka",
+    "alias": "Tachanka",
+    "nombreReal": "Alexsandr Senaviev",
+    "bando": "defensor",
+    "anioLanzamiento": 2015,
+    "temporada": "Lanzamiento",
+    "unidad": "Redhammer",
+    "pais": "Rusia",
+    "lugarNacimiento": "Saint Petersburg, Russia",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Entry",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Shumikha Launcher",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Proximity Alarm",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "DP27",
+      "9x19VSN"
+    ],
+    "armasSecundarias": [
+      "PMM",
+      "GSh-18",
+      "Bearing 9"
+    ],
+    "imagen": "/images/operators/tachanka.png"
+  },
+  {
+    "id": "caveira",
+    "alias": "Caveira",
+    "nombreReal": "Taina Pereira",
+    "bando": "defensor",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S3",
+    "unidad": "Ghosteyes",
+    "pais": "Brasil",
+    "lugarNacimiento": "Rinópolis, Brazil",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Silent Step",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Impact Grenade",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "M12",
+      "SPAS-15"
+    ],
+    "armasSecundarias": [
+      "Luison"
+    ],
+    "imagen": "/images/operators/caveira.png"
+  },
+  {
+    "id": "echo",
+    "alias": "Echo",
+    "nombreReal": "Masaru Enatsu",
+    "bando": "defensor",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S4",
+    "unidad": "Viperstrike",
+    "pais": "Japón",
+    "lugarNacimiento": "Tokyo, Japan (Suginami-ku)",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Intel",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Yokai",
+    "gadgetsSecundarios": [
+      "Impact Grenade",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "MP5SD",
+      "SuperNova"
+    ],
+    "armasSecundarias": [
+      "Bearing 9",
+      "P229"
+    ],
+    "imagen": "/images/operators/echo.png"
+  },
+  {
+    "id": "frost",
+    "alias": "Frost",
+    "nombreReal": "Tina Lin Tsang",
+    "bando": "defensor",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S1",
+    "unidad": "Wolfguard",
+    "pais": "Canadá",
+    "lugarNacimiento": "Vancouver, British Columbia",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Welcome Mat",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "Super 90",
+      "9mm C1"
+    ],
+    "armasSecundarias": [
+      "Mk1 9mm",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/frost.png"
+  },
+  {
+    "id": "valkyrie",
+    "alias": "Valkyrie",
+    "nombreReal": "Meghan J. Castellano",
+    "bando": "defensor",
+    "anioLanzamiento": 2016,
+    "temporada": "Y1S2",
+    "unidad": "Ghosteyes",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Oceanside, California",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Black Eye",
+    "gadgetsSecundarios": [
+      "Impact Grenade",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "MPX",
+      "SPAS-12"
+    ],
+    "armasSecundarias": [
+      "D-50"
+    ],
+    "imagen": "/images/operators/valkyrie.png"
+  },
+  {
+    "id": "ela",
+    "alias": "Ela",
+    "nombreReal": "Elżbieta Bosak",
+    "bando": "defensor",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S3",
+    "unidad": "Nighthaven",
+    "pais": "Polonia",
+    "lugarNacimiento": "Wrocław, Poland",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Crowd Control",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Grzmot Mine",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Deployable Shield",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "Scorpion EVO 3 A1",
+      "FO-12"
+    ],
+    "armasSecundarias": [
+      "RG15"
+    ],
+    "imagen": "/images/operators/ela.png"
+  },
+  {
+    "id": "lesion",
+    "alias": "Lesion",
+    "nombreReal": "Liu Tze Long",
+    "bando": "defensor",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S3",
+    "unidad": "Ghosteyes",
+    "pais": "China",
+    "lugarNacimiento": "Junk Bay, Hong Kong, China",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "GU",
+    "gadgetsSecundarios": [
+      "Observation Blocker",
+      "Bulletproof Camera"
+    ],
+    "armasPrimarias": [
+      "SIX12 SD",
+      "T-5 SMG"
+    ],
+    "armasSecundarias": [
+      "Q-929"
+    ],
+    "imagen": "/images/operators/lesion.png"
+  },
+  {
+    "id": "mira",
+    "alias": "Mira",
+    "nombreReal": "Elena María Álvarez",
+    "bando": "defensor",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S1",
+    "unidad": "Viperstrike",
+    "pais": "España",
+    "lugarNacimiento": "Madrid, Spain",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "Black Mirror",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "Vector .45 ACP",
+      "ITA12L"
+    ],
+    "armasSecundarias": [
+      "USP40",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/mira.png"
+  },
+  {
+    "id": "vigil",
+    "alias": "Vigil",
+    "nombreReal": "Chul Kyung Hwa",
+    "bando": "defensor",
+    "anioLanzamiento": 2017,
+    "temporada": "Y2S4",
+    "unidad": "Ghosteyes",
+    "pais": "Clasificado",
+    "lugarNacimiento": null,
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Anti-Gadget",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "ERC-7",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "K1A",
+      "BOSG.12.2"
+    ],
+    "armasSecundarias": [
+      "C75 Auto",
+      "SMG-12"
+    ],
+    "imagen": "/images/operators/vigil.png"
+  },
+  {
+    "id": "alibi",
+    "alias": "Alibi",
+    "nombreReal": "Aria de Luca",
+    "bando": "defensor",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S2",
+    "unidad": "Viperstrike",
+    "pais": "Libia",
+    "lugarNacimiento": "Tripoli, Libya",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Prisma",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "Mx4 Storm",
+      "ACS12"
+    ],
+    "armasSecundarias": [
+      "Keratos .357",
+      "Bailiff 410"
+    ],
+    "imagen": "/images/operators/alibi.png"
+  },
+  {
+    "id": "clash",
+    "alias": "Clash",
+    "nombreReal": "Morowa Evans",
+    "bando": "defensor",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S3",
+    "unidad": "Wolfguard",
+    "pais": "Reino Unido",
+    "lugarNacimiento": "London, England",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Intel",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "CCE Shield Mk2",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "CCE SHIELD MK2"
+    ],
+    "armasSecundarias": [
+      "P-10C",
+      "SPSMG9",
+      "Super Shorty"
+    ],
+    "imagen": "/images/operators/clash.png"
+  },
+  {
+    "id": "kaid",
+    "alias": "Kaid",
+    "nombreReal": "Jalal El Fassi",
+    "bando": "defensor",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S4",
+    "unidad": "Redhammer",
+    "pais": "Marruecos",
+    "lugarNacimiento": "Aroumd, Morocco",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Entry",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Rtila Electroclaw",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Nitro Cell",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "AUG A3",
+      "TCSG12"
+    ],
+    "armasSecundarias": [
+      ".44 MAG SEMI-AUTO",
+      "LFP586"
+    ],
+    "imagen": "/images/operators/kaid.png"
+  },
+  {
+    "id": "maestro",
+    "alias": "Maestro",
+    "nombreReal": "Adriano Martello",
+    "bando": "defensor",
+    "anioLanzamiento": 2018,
+    "temporada": "Y3S2",
+    "unidad": "Viperstrike",
+    "pais": "Italia",
+    "lugarNacimiento": "Rome, Italy",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "Evil Eye",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Impact Grenade",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "ALDA 5.56",
+      "ACS12"
+    ],
+    "armasSecundarias": [
+      "Keratos .357",
+      "Bailiff 410"
+    ],
+    "imagen": "/images/operators/maestro.png"
+  },
+  {
+    "id": "goyo",
+    "alias": "Goyo",
+    "nombreReal": "César Ruiz Hernández",
+    "bando": "defensor",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S3",
+    "unidad": "Redhammer",
+    "pais": "México",
+    "lugarNacimiento": "Culiacán Rosales, Mexico",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Volcán Canister",
+    "gadgetsSecundarios": [
+      "Proximity Alarm",
+      "Bulletproof Camera",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "Vector .45 ACP",
+      "TCSG12"
+    ],
+    "armasSecundarias": [
+      "P229"
+    ],
+    "imagen": "/images/operators/goyo.png"
+  },
+  {
+    "id": "mozzie",
+    "alias": "Mozzie",
+    "nombreReal": "Max Goose",
+    "bando": "defensor",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S1",
+    "unidad": "Ghosteyes",
+    "pais": "Australia",
+    "lugarNacimiento": "Portland, Australia",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "Pest Launcher",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Nitro Cell",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "Commando 9",
+      "P10 RONI"
+    ],
+    "armasSecundarias": [
+      "SDP 9mm",
+      "Super Shorty"
+    ],
+    "imagen": "/images/operators/mozzie.png"
+  },
+  {
+    "id": "wamai",
+    "alias": "Wamai",
+    "nombreReal": "Ngũgĩ Muchoki Furaha",
+    "bando": "defensor",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S4",
+    "unidad": "Nighthaven",
+    "pais": "Kenia",
+    "lugarNacimiento": "Lamu, Kenya",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Gadget",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Mag-net System",
+    "gadgetsSecundarios": [
+      "Deployable Shield",
+      "Proximity Alarm",
+      "Nitro Cell"
+    ],
+    "armasPrimarias": [
+      "AUG A2",
+      "MP5K"
+    ],
+    "armasSecundarias": [
+      "Super Shorty",
+      "P12",
+      "Keratos .357"
+    ],
+    "imagen": "/images/operators/wamai.png"
+  },
+  {
+    "id": "warden",
+    "alias": "Warden",
+    "nombreReal": "Collinn McKinley",
+    "bando": "defensor",
+    "anioLanzamiento": 2019,
+    "temporada": "Y4S2",
+    "unidad": "Ghosteyes",
+    "pais": "Estados Unidos",
+    "lugarNacimiento": "Louisville, Kentucky",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Gadget",
+      "Intel"
+    ],
+    "gadgetPrimario": "Glance Smart Glasses",
+    "gadgetsSecundarios": [
+      "Deployable Shield",
+      "Nitro Cell",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "M590A1",
+      "MPX",
+      "MBZ-19"
+    ],
+    "armasSecundarias": [
+      "P-10C",
+      "SMG-12"
+    ],
+    "imagen": "/images/operators/warden.png"
+  },
+  {
+    "id": "aruni",
+    "alias": "Aruni",
+    "nombreReal": "Apha Tawanroong",
+    "bando": "defensor",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S4",
+    "unidad": "Nighthaven",
+    "pais": "Tailandia",
+    "lugarNacimiento": "Ta Phraya District, Thailand",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Anti-Entry",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Surya Gate",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Barbed Wire"
+    ],
+    "armasPrimarias": [
+      "P10 RONI",
+      "Mk 14 EBR"
+    ],
+    "armasSecundarias": [
+      "PRB92"
+    ],
+    "imagen": "/images/operators/aruni.png"
+  },
+  {
+    "id": "melusi",
+    "alias": "Melusi",
+    "nombreReal": "Thandiwe Ndlovu",
+    "bando": "defensor",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S2",
+    "unidad": "Wolfguard",
+    "pais": "Sudáfrica",
+    "lugarNacimiento": "Louwsburg, South Africa",
+    "velocidad": 1,
+    "salud": 3,
+    "especialidades": [
+      "Intel",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Banshee Sonic Defense",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Impact Grenade"
+    ],
+    "armasPrimarias": [
+      "MP5",
+      "Super 90"
+    ],
+    "armasSecundarias": [
+      "ITA12S",
+      "RG15"
+    ],
+    "imagen": "/images/operators/melusi.png"
+  },
+  {
+    "id": "oryx",
+    "alias": "Oryx",
+    "nombreReal": "Saif Al Hadid",
+    "bando": "defensor",
+    "anioLanzamiento": 2020,
+    "temporada": "Y5S1",
+    "unidad": "Redhammer",
+    "pais": "Jordania",
+    "lugarNacimiento": "Azraq, Jordan",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "Remah Dash",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Proximity Alarm"
+    ],
+    "armasPrimarias": [
+      "SPAS-12",
+      "T-5 SMG"
+    ],
+    "armasSecundarias": [
+      "Bailiff 410",
+      "Reaper MK2",
+      "USP40"
+    ],
+    "imagen": "/images/operators/oryx.png"
+  },
+  {
+    "id": "thorn",
+    "alias": "Thorn",
+    "nombreReal": "Brianna Skehan",
+    "bando": "defensor",
+    "anioLanzamiento": 2021,
+    "temporada": "Y6S4",
+    "unidad": "Redhammer",
+    "pais": "Irlanda",
+    "lugarNacimiento": "County Kildare, Ireland",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Trapper"
+    ],
+    "gadgetPrimario": "Razorbloom Shell",
+    "gadgetsSecundarios": [
+      "Deployable Shield",
+      "Barbed Wire"
+    ],
+    "armasPrimarias": [
+      "UZK50Gi",
+      "M870"
+    ],
+    "armasSecundarias": [
+      "1911 TACOPS",
+      "C75 Auto"
+    ],
+    "imagen": "/images/operators/thorn.png"
+  },
+  {
+    "id": "thunderbird",
+    "alias": "Thunderbird",
+    "nombreReal": "Mina Sky",
+    "bando": "defensor",
+    "anioLanzamiento": 2021,
+    "temporada": "Y6S2",
+    "unidad": "Wolfguard",
+    "pais": "Canadá",
+    "lugarNacimiento": "Nakoda Territories",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "Kóna Station",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Bulletproof Camera",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "SPAS-15",
+      "Spear .308",
+      "MBZ-19"
+    ],
+    "armasSecundarias": [
+      "Bearing 9",
+      "Q-929",
+      "ITA12S"
+    ],
+    "imagen": "/images/operators/thunderbird.png"
+  },
+  {
+    "id": "azami",
+    "alias": "Azami",
+    "nombreReal": "Kana Fujiwara",
+    "bando": "defensor",
+    "anioLanzamiento": 2022,
+    "temporada": "Y7S1",
+    "unidad": "Viperstrike",
+    "pais": "Japón",
+    "lugarNacimiento": "Kyoto, Japan",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Support"
+    ],
+    "gadgetPrimario": "Kiba Barrier",
+    "gadgetsSecundarios": [
+      "Impact Grenade",
+      "Barbed Wire"
+    ],
+    "armasPrimarias": [
+      "9X19SVN",
+      "ACS12"
+    ],
+    "armasSecundarias": [
+      "D-50"
+    ],
+    "imagen": "/images/operators/azami.png"
+  },
+  {
+    "id": "solis",
+    "alias": "Solis",
+    "nombreReal": "Ana Valentina Díaz",
+    "bando": "defensor",
+    "anioLanzamiento": 2022,
+    "temporada": "Y7S4",
+    "unidad": "Ghosteyes",
+    "pais": "Colombia",
+    "lugarNacimiento": "Zipaquirá, Colombia",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support",
+      "Intel"
+    ],
+    "gadgetPrimario": "Spec-IO Electro-Sensor",
+    "gadgetsSecundarios": [
+      "Impact Grenade",
+      "Proximity Alarm"
+    ],
+    "armasPrimarias": [
+      "ITA12L",
+      "P90"
+    ],
+    "armasSecundarias": [
+      "SMG-11"
+    ],
+    "imagen": "/images/operators/solis.png"
+  },
+  {
+    "id": "fenrir",
+    "alias": "Fenrir",
+    "nombreReal": "Emil Svensson",
+    "bando": "defensor",
+    "anioLanzamiento": 2023,
+    "temporada": "Y8S2",
+    "unidad": "Redhammer",
+    "pais": "Suecia",
+    "lugarNacimiento": "Uppsala, Sweden",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Trapper",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "F-Natt Dread Mine",
+    "gadgetsSecundarios": [
+      "Bulletproof Camera",
+      "Observation Blocker"
+    ],
+    "armasPrimarias": [
+      "MP7",
+      "SASG-12"
+    ],
+    "armasSecundarias": [
+      "5.7 USG"
+    ],
+    "imagen": "/images/operators/fenrir.png"
+  },
+  {
+    "id": "tubarao",
+    "alias": "Tubarão",
+    "nombreReal": "Isaac Nunes Oliveira",
+    "bando": "defensor",
+    "anioLanzamiento": 2023,
+    "temporada": "Y8S4",
+    "unidad": "Wolfguard",
+    "pais": "Portugal",
+    "lugarNacimiento": "Ponta Delgada, Portugal",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Crowd Control",
+      "Anti-Gadget"
+    ],
+    "gadgetPrimario": "Zoto Canister",
+    "gadgetsSecundarios": [
+      "Nitro Cell",
+      "Proximity Alarm"
+    ],
+    "armasPrimarias": [
+      "MPX",
+      "AR-15.50"
+    ],
+    "armasSecundarias": [
+      "P226 Mk 25"
+    ],
+    "imagen": "/images/operators/tubarao.png"
+  },
+  {
+    "id": "sentry",
+    "alias": "Sentry",
+    "nombreReal": "Clasificado",
+    "bando": "defensor",
+    "anioLanzamiento": 2024,
+    "temporada": "Y9S2",
+    "unidad": "Sin escuadrón",
+    "pais": "Desconocido",
+    "lugarNacimiento": null,
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Support"
+    ],
+    "gadgetPrimario": "Ninguno",
+    "gadgetsSecundarios": [
+      "Barbed Wire",
+      "Bulletproof Camera",
+      "Deployable Shield",
+      "Observation Blocker",
+      "Impact Grenade",
+      "Nitro Cell",
+      "Proximity Alarm"
+    ],
+    "armasPrimarias": [
+      "Commando 9",
+      "M870",
+      "TCSG12"
+    ],
+    "armasSecundarias": [
+      "C75 Auto",
+      "Super Shorty"
+    ],
+    "imagen": "/images/operators/sentry.png"
+  },
+  {
+    "id": "skopos",
+    "alias": "Skopós",
+    "nombreReal": "Kure Galanos",
+    "bando": "defensor",
+    "anioLanzamiento": 2024,
+    "temporada": "Y9S3",
+    "unidad": "Wolfguard",
+    "pais": "Chipre",
+    "lugarNacimiento": "Nicosia, Cyprus",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Intel",
+      "Support"
+    ],
+    "gadgetPrimario": "V10 Pantheon Shells",
+    "gadgetsSecundarios": [
+      "Impact Grenade",
+      "Proximity Alarm"
+    ],
+    "armasPrimarias": [
+      "PCX-33"
+    ],
+    "armasSecundarias": [
+      "P229"
+    ],
+    "imagen": "/images/operators/skopos.png"
+  },
+  {
+    "id": "denari",
+    "alias": "Denari",
+    "nombreReal": "Leon Winzenried",
+    "bando": "defensor",
+    "anioLanzamiento": 2025,
+    "temporada": "Y10S3",
+    "unidad": "Nighthaven",
+    "pais": "Suiza",
+    "lugarNacimiento": "Lugano, Switzerland",
+    "velocidad": 3,
+    "salud": 1,
+    "especialidades": [
+      "Anti-Entry",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "T.R.I.P. Connector",
+    "gadgetsSecundarios": [
+      "Observation Blocker",
+      "Deployable Shield"
+    ],
+    "armasPrimarias": [
+      "Scorpion EVO 3 A1",
+      "FMG-9"
+    ],
+    "armasSecundarias": [
+      "Glaive-12",
+      "P226 Mk 25"
+    ],
+    "imagen": "/images/operators/denari.png"
+  },
+  {
+    "id": "noor",
+    "alias": "Noor",
+    "nombreReal": "Ahmed Murad",
+    "bando": "defensor",
+    "anioLanzamiento": 2026,
+    "temporada": "Y11S3",
+    "unidad": "Sin escuadrón",
+    "pais": "Egipto",
+    "lugarNacimiento": "Beni Suef, Egypt",
+    "velocidad": 2,
+    "salud": 2,
+    "especialidades": [
+      "Anti-Entry",
+      "Crowd Control"
+    ],
+    "gadgetPrimario": "Horus Lance Launcher",
+    "gadgetsSecundarios": [
+      "Deployable Shield",
+      "Barbed Wire"
+    ],
+    "armasPrimarias": [
+      "Commando 9",
+      "ALDA 5.56"
+    ],
+    "armasSecundarias": [
+      "1911 TACOPS",
+      "Bailiff 410"
+    ],
+    "imagen": "/images/operators/noor.png"
+  }
+]

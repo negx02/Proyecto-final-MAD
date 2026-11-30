@@ -6,7 +6,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "verificar:operadores": "node scripts/verificar-operadores.mjs",
+    "probar:busqueda": "node scripts/probar-busqueda.mjs"
   },
   "dependencies": {
     "astro": "^5.14.1"

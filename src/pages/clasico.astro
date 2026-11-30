@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBar from '../components/SearchBar.astro';
 ---
 
 <BaseLayout
@@ -7,10 +8,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   subtitulo="Tactical Protocol v2.4"
   activo="/clasico"
 >
-  <main class="clasico">
+  <main class="contenedor clasico">
     <div class="clasico__hero"></div>
     <div class="clasico__pistas"></div>
-    <div class="clasico__busqueda"></div>
+    <div class="clasico__busqueda">
+      <SearchBar />
+    </div>
     <div class="clasico__matriz"></div>
     <div class="clasico__resultado"></div>
     <div class="clasico__telemetria"></div>
@@ -22,11 +25,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     display: flex;
     flex-direction: column;
     gap: var(--espacio-6);
-    width: 100%;
-    max-width: var(--ancho-maximo);
-    margin-inline: auto;
     padding-block: var(--espacio-8);
-    padding-inline: var(--espacio-6);
   }
 
   .clasico__hero {
