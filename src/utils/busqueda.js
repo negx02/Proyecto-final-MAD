@@ -25,3 +25,19 @@ export function normalizarTexto(texto = '') {
     .replace(/\p{M}/gu, '')
     .replace(/[^a-z0-9]/g, '');
 }
+
+// HU-17 · Operadores cuyo alias contiene el texto, sin los ya intentados.
+// Primero los que empiezan con el texto y después el resto, cada grupo en orden alfabético.
+export function filtrarOperadores(texto, lista, idsExcluidos = []) {
+  const buscado = normalizarTexto(texto);
+  if (!buscado) return [];
+
+  const excluidos = new Set(idsExcluidos);
+  return lista
+    .filter((operador) => !excluidos.has(operador.id) && normalizarTexto(operador.alias).includes(buscado))
+    .sort((a, b) => {
+      const aEmpieza = normalizarTexto(a.alias).startsWith(buscado) ? 0 : 1;
+      const bEmpieza = normalizarTexto(b.alias).startsWith(buscado) ? 0 : 1;
+      return aEmpieza - bEmpieza || a.alias.localeCompare(b.alias, 'es');
+    });
+}
