@@ -9,10 +9,14 @@ import SearchBar from '../components/SearchBar.astro';
   activo="/clasico"
 >
   <main class="contenedor clasico">
-    <p class="etiqueta-mono">Vista 2 · Modo clásico</p>
-    <h1>Modo clásico</h1>
-    <SearchBar />
-    <a href="/">Volver al menú principal</a>
+    <div class="clasico__hero"></div>
+    <div class="clasico__pistas"></div>
+    <div class="clasico__busqueda">
+      <SearchBar />
+    </div>
+    <div class="clasico__matriz"></div>
+    <div class="clasico__resultado"></div>
+    <div class="clasico__telemetria"></div>
   </main>
 </BaseLayout>
 
@@ -20,9 +24,33 @@ import SearchBar from '../components/SearchBar.astro';
   .clasico {
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: var(--espacio-6);
     padding-block: var(--espacio-8);
-    text-align: center;
+  }
+
+  .clasico__hero {
+    min-height: 160px;
+  }
+
+  .clasico__pistas {
+    min-height: 120px;
+  }
+
+  .clasico__busqueda {
+    display: flex;
+    justify-content: center;
+    min-height: 56px;
+  }
+
+  .clasico__matriz {
+    min-height: 320px;
+  }
+
+  .clasico__resultado {
+    min-height: 64px;
+  }
+
+  .clasico__telemetria {
+    min-height: 120px;
   }
 </style>
