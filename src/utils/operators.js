@@ -1,19 +1,13 @@
 // HU-15 · Acceso a los datos e imágenes de los operadores (src/data/operators.json)
 import listaOperadores from '../data/operators.json' with { type: 'json' };
+import { normalizarTexto } from './busqueda.js';
 
 export const IMAGEN_GENERICA = '/images/operators/generico.svg';
 
 export const operadores = listaOperadores;
 
 // Quita acentos, espacios y signos para comparar alias ("nokk" encuentra a "Nøkk")
-export function normalizarAlias(texto = '') {
-  return texto
-    .toLowerCase()
-    .replace(/ø/g, 'o')
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]/g, '');
-}
+export const normalizarAlias = normalizarTexto;
 
 const operadoresPorAlias = new Map(operadores.map((operador) => [normalizarAlias(operador.alias), operador]));
 

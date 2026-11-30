@@ -1,0 +1,211 @@
+---
+// HU-16 · Barra de búsqueda para adivinar al operador
+---
+
+<form class="busqueda" id="busqueda" autocomplete="off" novalidate>
+  <label class="busqueda__barra">
+    <span class="busqueda__icono" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="8" stroke-dasharray="3.2 2.1" />
+        <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" />
+      </svg>
+    </span>
+    <span class="visualmente-oculto">Nombre del operador</span>
+    <input
+      class="busqueda__campo"
+      id="busqueda-campo"
+      type="text"
+      name="operador"
+      inputmode="text"
+      maxlength="20"
+      spellcheck="false"
+      autocapitalize="off"
+      placeholder="Escribe el nombre de un operador..."
+      aria-describedby="busqueda-mensaje"
+    />
+    <button class="busqueda__boton" type="submit">
+      Ingresar
+      <span aria-hidden="true">→</span>
+    </button>
+  </label>
+
+  <p class="busqueda__mensaje" id="busqueda-mensaje" aria-live="polite"></p>
+</form>
+
+<script>
+  import { soloLetras } from '../utils/busqueda.js';
+  import { buscarOperador } from '../utils/operators.js';
+
+  const formulario = document.getElementById('busqueda') as HTMLFormElement | null;
+  const campo = document.getElementById('busqueda-campo') as HTMLInputElement | null;
+  const mensaje = document.getElementById('busqueda-mensaje');
+
+  function mostrarMensaje(texto: string, tipo: 'error' | 'ok' | '' = '') {
+    if (!mensaje) return;
+    mensaje.textContent = texto;
+    mensaje.dataset.tipo = tipo;
+  }
+
+  // Quita todo lo que no sea letra (al escribir, pegar o arrastrar) sin mover el cursor de lugar
+  function filtrarCampo() {
+    if (!campo) return;
+    const original = campo.value;
+    const limpio = soloLetras(original);
+    if (limpio === original) return;
+
+    const cursor = campo.selectionStart ?? original.length;
+    const nuevaPosicion = soloLetras(original.slice(0, cursor)).length;
+    campo.value = limpio;
+    campo.setSelectionRange(nuevaPosicion, nuevaPosicion);
+  }
+
+  // Con teclas muertas (¨ + a = ä) se espera a que termine la composición para no cortar la letra
+  campo?.addEventListener('input', (evento) => {
+    mostrarMensaje('');
+    if (!(evento as InputEvent).isComposing) filtrarCampo();
+  });
+  campo?.addEventListener('compositionend', filtrarCampo);
+
+  formulario?.addEventListener('submit', (evento) => {
+    evento.preventDefault();
+    if (!campo) return;
+
+    const texto = campo.value.trim();
+    if (!texto) {
+      mostrarMensaje('Escribe el nombre de un operador.', 'error');
+      campo.focus();
+      return;
+    }
+
+    const operador = buscarOperador(texto);
+    if (!operador) {
+      mostrarMensaje(`No hay ningún operador llamado «${texto}».`, 'error');
+      campo.focus();
+      return;
+    }
+
+    // Las siguientes HU (comparación, pistas y tabla) escuchan este evento
+    document.dispatchEvent(new CustomEvent('r6sdle:intento', { detail: operador }));
+    mostrarMensaje(`Intento: ${operador.alias}`, 'ok');
+    campo.value = '';
+    campo.focus();
+  });
+</script>
+
+<style>
+  .busqueda {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-2);
+    width: 100%;
+    max-width: 720px;
+  }
+
+  .busqueda__barra {
+    display: flex;
+    align-items: stretch;
+    min-height: 52px;
+    overflow: hidden;
+    background-color: var(--color-fondo-alt);
+    border: 1px solid var(--color-naranja);
+    border-radius: var(--radio);
+    box-shadow: 0 0 14px rgba(245, 165, 36, 0.18);
+    transition: box-shadow 0.15s ease;
+  }
+
+  .busqueda__barra:focus-within {
+    box-shadow: var(--brillo-naranja);
+  }
+
+  .busqueda__icono {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-inline: var(--espacio-4) var(--espacio-3);
+    color: var(--color-naranja);
+  }
+
+  .busqueda__campo {
+    flex: 1;
+    min-width: 0;
+    padding-right: var(--espacio-3);
+    font-size: var(--texto-lg);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+  }
+
+  .busqueda__campo::placeholder {
+    color: var(--color-texto-tenue);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: none;
+  }
+
+  .busqueda__boton {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-2);
+    flex-shrink: 0;
+    padding-inline: var(--espacio-6);
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-sm);
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-fondo);
+    background-color: var(--color-naranja);
+    border-left: 1px solid var(--color-naranja);
+    transition: background-color 0.15s ease;
+  }
+
+  .busqueda__boton:hover {
+    background-color: var(--color-naranja-fuerte);
+  }
+
+  .busqueda__boton:focus-visible {
+    background-color: var(--color-naranja-fuerte);
+    outline: 2px solid var(--color-texto);
+    outline-offset: -4px;
+  }
+
+  .busqueda__mensaje {
+    min-height: 1.6em;
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  .busqueda__mensaje[data-tipo='error'] {
+    color: var(--color-incorrecto);
+  }
+
+  .busqueda__mensaje[data-tipo='ok'] {
+    color: var(--color-cian);
+  }
+
+  .visualmente-oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 480px) {
+    .busqueda__boton {
+      padding-inline: var(--espacio-4);
+    }
+
+    .busqueda__campo {
+      font-size: var(--texto-base);
+    }
+  }
+</style>
