@@ -9,7 +9,8 @@
   "astro": "astro",
   "verificar:operadores": "node scripts/verificar-operadores.mjs",
   "probar:busqueda": "node scripts/probar-busqueda.mjs",
-  "probar:comparacion": "node scripts/probar-comparacion.mjs"
+  "probar:comparacion": "node scripts/probar-comparacion.mjs",
+  "probar:matriz": "node scripts/probar-matriz.mjs"
   },
   "dependencies": {
     "astro": "^5.14.1"
