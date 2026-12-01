@@ -17,6 +17,8 @@ export function valorVisible(clave, operador) {
       return operador.bando === 'atacante' ? 'Atacante' : 'Defensor';
     case 'anio':
       return String(operador.anioLanzamiento);
+    case 'unidad':
+      return operador.organizacion;
     case 'velocidad':
       return `${operador.velocidad} / 3`;
     case 'salud':
@@ -25,7 +27,6 @@ export function valorVisible(clave, operador) {
       return String(operador[clave]);
   }
 }
-
 
 const FLECHAS = {
   menor: { flecha: 'arriba', simbolo: '↑', texto: 'Es mayor' },
