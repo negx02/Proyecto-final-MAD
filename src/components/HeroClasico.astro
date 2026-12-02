@@ -1,51 +1,34 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import SearchBar from '../components/SearchBar.astro';
-import HeroClasico from '../components/HeroClasico.astro';
-import MatrizDeduccion from '../components/MatrizDeduccion.astro';
-import PistasClasico from '../components/PistasClasico.astro';
 ---
 
-<BaseLayout
-  title="R6SDLE | Modo clásico"
-  subtitulo="Tactical Protocol v2.4"
-  activo="/clasico"
->
-  <main class="contenedor clasico">
-    <HeroClasico />
-    <div class="clasico__pistas">
-      <PistasClasico />
-    </div>
-    <div class="clasico__busqueda">
-      <SearchBar />
-    </div>
-    <div class="clasico__matriz">
-      <MatrizDeduccion />
-    </div>
-    <div class="clasico__resultado"></div>
-    <div class="clasico__telemetria"></div>
-  </main>
-</BaseLayout>
+<section class="hero-clasico">
+  <div class="hero-clasico__insignia"></div>
+  <div class="hero-clasico__titulo"></div>
+  <div class="hero-clasico__instrucciones"></div>
+</section>
 
 <style>
-  .clasico {
+  .hero-clasico {
     display: flex;
     flex-direction: column;
-    gap: var(--espacio-6);
-    padding-block: var(--espacio-8);
+    align-items: center;
+    gap: var(--espacio-3);
+    width: 100%;
+    padding-block: var(--espacio-6);
+    text-align: center;
   }
 
-  .clasico__busqueda {
-    display: flex;
-    justify-content: center;
-    min-height: 56px;
+  .hero-clasico__insignia {
+    min-height: 28px;
   }
 
-  .clasico__resultado {
+  .hero-clasico__titulo {
     min-height: 64px;
   }
 
-  .clasico__telemetria {
-    min-height: 120px;
+  .hero-clasico__instrucciones {
+    min-height: 48px;
+    width: 100%;
+    max-width: 640px;
   }
 </style>
