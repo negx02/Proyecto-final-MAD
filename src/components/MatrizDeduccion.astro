@@ -1,0 +1,318 @@
+---
+import { COLUMNAS } from '../utils/matriz.js';
+---
+
+<section class="matriz" aria-labelledby="matriz-titulo">
+  <header class="matriz__encabezado">
+    <div>
+      <h2 class="matriz__titulo" id="matriz-titulo">Matriz de deducción</h2>
+      <p class="matriz__orden">Orden de despliegue: reciente arriba</p>
+    </div>
+    <p class="matriz__contador" id="matriz-contador" aria-live="polite"></p>
+  </header>
+
+  <div class="matriz__envoltorio">
+    <table class="matriz__tabla">
+      <thead>
+        <tr>
+          <th scope="col" class="matriz__columna matriz__columna--operador">Operador</th>
+          {COLUMNAS.map((columna) => <th scope="col" class="matriz__columna">{columna.titulo}</th>)}
+        </tr>
+      </thead>
+      <tbody id="matriz-cuerpo"></tbody>
+    </table>
+  </div>
+</section>
+
+<script>
+  import { operadores, ponerImagenOperador } from '../utils/operators.js';
+  import { leerIntentos, MAX_INTENTOS } from '../utils/intentos.js';
+  import { operadorDelDia } from '../utils/objetivo.js';
+  import { compararIntento } from '../utils/comparacion.js';
+  import { COLUMNAS, describirFila, contadorIntentos } from '../utils/matriz.js';
+
+  type Operador = (typeof operadores)[number];
+
+  const cuerpo = document.getElementById('matriz-cuerpo') as HTMLTableSectionElement | null;
+  const contador = document.getElementById('matriz-contador');
+
+  function crearCeldaOperador(operador: Operador, numero: number) {
+    const celda = document.createElement('th');
+    celda.scope = 'row';
+    celda.className = 'operador';
+
+    const miniatura = document.createElement('img');
+    miniatura.className = 'operador__miniatura';
+    miniatura.loading = 'lazy';
+    miniatura.width = 48;
+    miniatura.height = 48;
+    ponerImagenOperador(miniatura, operador);
+
+    const datos = document.createElement('div');
+    datos.className = 'operador__datos';
+    const alias = document.createElement('span');
+    alias.className = 'operador__alias';
+    alias.textContent = operador.alias;
+    const etiqueta = document.createElement('span');
+    etiqueta.className = 'operador__intento';
+    etiqueta.textContent = `Intento #${numero}`;
+    datos.append(alias, etiqueta);
+
+    celda.append(miniatura, datos);
+    return celda;
+  }
+
+  function crearCelda(datos: ReturnType<typeof describirFila>[number]) {
+    const celda = document.createElement('td');
+    celda.className = `celda celda--${datos.estado}`;
+    celda.dataset.atributo = datos.clave;
+
+    const valor = document.createElement('span');
+    valor.className = 'celda__valor';
+    valor.textContent = datos.valor;
+
+    const estado = document.createElement('span');
+    estado.className = 'celda__estado';
+    const icono = document.createElement('span');
+    icono.className = 'celda__icono';
+    icono.setAttribute('aria-hidden', 'true');
+    icono.textContent = datos.icono;
+    const texto = document.createElement('span');
+    texto.textContent = datos.texto;
+    estado.append(icono, texto);
+
+    celda.append(valor, estado);
+
+    if (datos.flecha) {
+      const flecha = document.createElement('span');
+      flecha.className = `celda__flecha celda__flecha--${datos.flecha}`;
+      flecha.setAttribute('aria-hidden', 'true');
+      flecha.textContent = datos.simboloFlecha;
+      celda.append(flecha);
+    }
+    return celda;
+  }
+
+  function crearFila(operador: Operador, numero: number) {
+    const comparacion = compararIntento(operador, operadorDelDia());
+    const fila = document.createElement('tr');
+    fila.className = 'fila';
+    fila.dataset.intento = String(numero);
+    fila.append(crearCeldaOperador(operador, numero), ...describirFila(comparacion, operador).map(crearCelda));
+    return fila;
+  }
+
+  function crearFilaVacia() {
+    const fila = document.createElement('tr');
+    fila.className = 'matriz__vacio';
+    const celda = document.createElement('td');
+    celda.colSpan = COLUMNAS.length + 1;
+    celda.textContent = 'Aún no hay intentos. Escribe el nombre de un operador para empezar.';
+    fila.append(celda);
+    return fila;
+  }
+
+  function actualizarContador() {
+    if (!contador) return;
+    const { usados, restantes } = contadorIntentos(leerIntentos().length, MAX_INTENTOS);
+    contador.textContent = `Intentos usados: ${usados} · Restantes: ${restantes}`;
+  }
+
+  function dibujarIntentosGuardados() {
+    if (!cuerpo) return;
+    const ids = leerIntentos();
+    const filas = ids
+      .map((id, indice) => ({ operador: operadores.find((op) => op.id === id), numero: indice + 1 }))
+      .filter((intento): intento is { operador: Operador; numero: number } => Boolean(intento.operador))
+      .reverse()
+      .map(({ operador, numero }) => crearFila(operador, numero));
+
+    cuerpo.replaceChildren(...(filas.length ? filas : [crearFilaVacia()]));
+    actualizarContador();
+  }
+
+  document.addEventListener('r6sdle:intento', (evento) => {
+    if (!cuerpo) return;
+    const operador = (evento as CustomEvent<Operador>).detail;
+    cuerpo.querySelector('.matriz__vacio')?.remove();
+    cuerpo.prepend(crearFila(operador, leerIntentos().length));
+    actualizarContador();
+  });
+
+  dibujarIntentosGuardados();
+</script>
+
+<style>
+  .matriz {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-3);
+    width: 100%;
+  }
+
+  .matriz__encabezado {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--espacio-2) var(--espacio-6);
+  }
+
+  .matriz__titulo {
+    font-size: var(--texto-xl);
+    text-transform: uppercase;
+    color: var(--color-texto);
+  }
+
+  .matriz__orden,
+  .matriz__contador {
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  .matriz__contador {
+    color: var(--color-cian);
+  }
+
+  .matriz__envoltorio {
+    overflow-x: auto;
+    background-color: var(--color-superficie);
+    border: var(--borde-fino);
+    border-radius: var(--radio-lg);
+  }
+
+  .matriz__tabla {
+    width: 100%;
+    min-width: 820px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: center;
+  }
+
+  .matriz__columna {
+    padding: var(--espacio-3) var(--espacio-2);
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-texto-suave);
+    background-color: var(--color-fondo-alt);
+    border-bottom: var(--borde-fino);
+  }
+
+  .matriz__columna--operador {
+    text-align: left;
+    padding-left: var(--espacio-4);
+  }
+
+  .matriz__vacio td {
+    padding: var(--espacio-8) var(--espacio-4);
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  /* Filas e hijos creados desde JavaScript (necesitan :global) */
+  .matriz :global(.fila > *) {
+    padding: var(--espacio-2);
+    border-bottom: 1px solid var(--color-borde-suave);
+    vertical-align: middle;
+  }
+
+  .matriz :global(.fila:last-child > *) {
+    border-bottom: none;
+  }
+
+  .matriz :global(.operador) {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-3);
+    min-width: 190px;
+    padding-left: var(--espacio-4);
+    text-align: left;
+  }
+
+  .matriz :global(.operador__miniatura) {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    object-position: center top;
+    background-color: var(--color-fondo);
+    border: var(--borde-fino);
+    border-radius: var(--radio);
+  }
+
+  .matriz :global(.operador__datos) {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+  }
+
+  .matriz :global(.operador__alias) {
+    font-family: var(--fuente-titulo);
+    font-size: var(--texto-lg);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .matriz :global(.operador__intento) {
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  .matriz :global(.celda) {
+    position: relative;
+    min-width: 110px;
+    border-left: 1px solid var(--color-borde-suave);
+  }
+
+  .matriz :global(.celda__valor) {
+    display: block;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .matriz :global(.celda__estado) {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-1);
+    margin-top: var(--espacio-1);
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .matriz :global(.celda__flecha) {
+    display: block;
+    font-size: var(--texto-lg);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .matriz :global(.celda--correcto) {
+    color: var(--color-correcto);
+    background-color: var(--color-correcto-fondo);
+  }
+
+  .matriz :global(.celda--parcial) {
+    color: var(--color-parcial);
+    background-color: var(--color-parcial-fondo);
+  }
+
+  .matriz :global(.celda--incorrecto) {
+    color: var(--color-incorrecto);
+    background-color: var(--color-incorrecto-fondo);
+  }
+</style>

@@ -1,5 +1,4 @@
-// HU-15 · Comprueba que src/data/operators.json se importa y cumple la estructura acordada.
-// Uso: npm run verificar:operadores
+
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { operadores, buscarOperador, normalizarAlias, IMAGEN_GENERICA } from '../src/utils/operators.js';

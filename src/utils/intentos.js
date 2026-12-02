@@ -2,6 +2,9 @@
 // Al cambiar el día la lista empieza vacía.
 const CLAVE = 'r6sdle-intentos';
 
+// HU-19 · Total de intentos por partida (valor provisional: confirmar con el equipo)
+export const MAX_INTENTOS = 8;
+
 function claveFecha(fecha) {
   const mes = String(fecha.getMonth() + 1).padStart(2, '0');
   const dia = String(fecha.getDate()).padStart(2, '0');
