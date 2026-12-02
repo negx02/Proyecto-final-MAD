@@ -34,7 +34,7 @@ import ModeCard from '../components/ModeCard.astro';
     max-width: var(--ancho-maximo);
     margin-inline: auto;
     padding-block: var(--espacio-8);
-    padding-inline: var(--espacio-6);
+    padding-inline: var(--margen-lateral);
   }
 
   .principal__tarjetas {
@@ -50,10 +50,12 @@ import ModeCard from '../components/ModeCard.astro';
   }
 
   .principal__operador {
+    min-width: 0;
     min-height: 320px;
   }
 
   .principal__modo {
+    min-width: 0;
     min-height: 170px;
   }
 
@@ -64,5 +66,36 @@ import ModeCard from '../components/ModeCard.astro';
     gap: var(--espacio-4);
     min-height: 48px;
     margin-top: var(--espacio-6);
+  }
+
+  /* HU-24: tableta — el modo arriba a todo lo ancho y los dos operadores debajo, lado a lado */
+  @media (max-width: 1024px) {
+    .principal {
+      min-height: auto;
+    }
+
+    .principal__cuadricula {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+    }
+
+    .principal__modo {
+      grid-column: 1 / -1;
+      order: -1;
+      min-height: auto;
+    }
+  }
+
+  /* HU-24: celular — una sola columna; los operadores pasan debajo del modo */
+  @media (max-width: 480px) {
+    .principal {
+      gap: var(--espacio-4);
+      padding-block: var(--espacio-6);
+    }
+
+    .principal__cuadricula {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--espacio-4);
+    }
   }
 </style>

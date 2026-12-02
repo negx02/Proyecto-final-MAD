@@ -46,7 +46,9 @@ const { activo } = Astro.props;
 
     /* HU-07: enlaces */
   .nav__enlace {
+    display: inline-block;
     padding: var(--espacio-1) var(--espacio-2);
+    white-space: nowrap;
     color: var(--color-texto-suave);
     border-bottom: 2px solid transparent;
     transition: color 0.15s ease, border-color 0.15s ease;
@@ -59,5 +61,22 @@ const { activo } = Astro.props;
   .nav__enlace[aria-current='page'] {
     color: var(--color-naranja);
     border-bottom-color: var(--color-naranja);
+  }
+
+  /* HU-24: tableta y celular */
+  @media (max-width: 1024px) {
+    .nav__lista {
+      gap: var(--espacio-4);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .nav__lista {
+      gap: var(--espacio-2);
+    }
+
+    .nav__enlace {
+      padding-inline: var(--espacio-1);
+    }
   }
 </style>

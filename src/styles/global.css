@@ -1,3 +1,11 @@
+/*
+  HU-24 · Puntos de quiebre (las variables CSS no funcionan dentro de @media,
+  así que estos tres rangos se usan escritos igual en todos los componentes):
+    Celular       hasta 480 px      @media (max-width: 480px)
+    Tableta       481 a 1024 px     @media (max-width: 1024px)   (+ la regla de celular encima)
+    Computadora   1025 px o más     estilos base, sin @media
+*/
+
 :root {
   --color-fondo: #070b11;
   --color-fondo-alt: #0b111a;
@@ -48,6 +56,15 @@
   --ancho-maximo: 1180px;
   --borde-fino: 1px solid var(--color-borde);
   --brillo-naranja: 0 0 24px rgba(245, 165, 36, 0.45);
+
+  /* Margen lateral de la página; se reduce en celular */
+  --margen-lateral: var(--espacio-6);
+}
+
+@media (max-width: 480px) {
+  :root {
+    --margen-lateral: var(--espacio-4);
+  }
 }
 
 *,
@@ -144,5 +161,5 @@ ol {
   width: 100%;
   max-width: var(--ancho-maximo);
   margin-inline: auto;
-  padding-inline: var(--espacio-6);
+  padding-inline: var(--margen-lateral);
 }
