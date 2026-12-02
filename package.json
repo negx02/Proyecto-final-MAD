@@ -3,15 +3,15 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-  "dev": "astro dev",
-  "build": "astro build",
-  "preview": "astro preview",
-  "astro": "astro",
-  "verificar:operadores": "node scripts/verificar-operadores.mjs",
-  "probar:busqueda": "node scripts/probar-busqueda.mjs",
-  "probar:comparacion": "node scripts/probar-comparacion.mjs",
-  "probar:matriz": "node scripts/probar-matriz.mjs",
-   "probar:pistas": "node scripts/probar-pistas.mjs"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "verificar:operadores": "node scripts/verificar-operadores.mjs",
+    "probar:busqueda": "node scripts/probar-busqueda.mjs",
+    "probar:comparacion": "node scripts/probar-comparacion.mjs",
+    "probar:matriz": "node scripts/probar-matriz.mjs",
+    "probar:pistas": "node scripts/probar-pistas.mjs"
   },
   "dependencies": {
     "astro": "^5.14.1"
