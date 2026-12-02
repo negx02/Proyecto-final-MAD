@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBar from '../components/SearchBar.astro';
 import HeroClasico from '../components/HeroClasico.astro';
 import MatrizDeduccion from '../components/MatrizDeduccion.astro';
+import PistasClasico from '../components/PistasClasico.astro';
 ---
 
 <BaseLayout
@@ -12,7 +13,9 @@ import MatrizDeduccion from '../components/MatrizDeduccion.astro';
 >
   <main class="contenedor clasico">
     <HeroClasico />
-    <div class="clasico__pistas"></div>
+     <div class="clasico__pistas">
+      <PistasClasico />
+    </div>
     <div class="clasico__busqueda">
       <SearchBar />
     </div>
@@ -32,9 +35,7 @@ import MatrizDeduccion from '../components/MatrizDeduccion.astro';
     padding-block: var(--espacio-8);
   }
 
-  .clasico__pistas {
-    min-height: 120px;
-  }
+ 
 
   .clasico__busqueda {
     display: flex;

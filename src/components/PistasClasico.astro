@@ -1,0 +1,178 @@
+---
+import { PISTAS } from '../utils/pistas.js';
+---
+
+<section class="pistas" aria-label="Pistas">
+  {
+    PISTAS.map((pista) => (
+      <article class="pista pista--bloqueada" data-pista={pista.clave}>
+        <header class="pista__encabezado">
+          <span class="pista__icono" aria-hidden="true" />
+          <h3 class="pista__titulo">{pista.titulo}</h3>
+        </header>
+        <div class="pista__cuerpo" />
+        <div class="pista__progreso" aria-hidden="true">
+          <span class="pista__barra" />
+        </div>
+      </article>
+    ))
+  }
+</section>
+
+<script>
+  import { operadorDelDia } from '../utils/objetivo.js';
+  import { leerIntentos } from '../utils/intentos.js';
+  import { PISTAS, estadoPistas, contenidoPista } from '../utils/pistas.js';
+
+  const ICONO_CANDADO =
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  const ICONO_ABIERTO =
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>';
+
+  function dibujarPistas() {
+    const usados = leerIntentos().length;
+    const estados = estadoPistas(usados);
+
+    for (const estado of estados) {
+      const tarjeta = document.querySelector<HTMLElement>(`[data-pista="${estado.clave}"]`);
+      if (!tarjeta) continue;
+
+      const cuerpo = tarjeta.querySelector<HTMLElement>('.pista__cuerpo');
+      const icono = tarjeta.querySelector<HTMLElement>('.pista__icono');
+      const barra = tarjeta.querySelector<HTMLElement>('.pista__barra');
+      if (!cuerpo || !icono || !barra) continue;
+
+      tarjeta.classList.toggle('pista--bloqueada', !estado.desbloqueada);
+      tarjeta.classList.toggle('pista--desbloqueada', estado.desbloqueada);
+      icono.innerHTML = estado.desbloqueada ? ICONO_ABIERTO : ICONO_CANDADO;
+      barra.style.width = `${Math.round(estado.progreso * 100)}%`;
+
+      if (!estado.desbloqueada) {
+        const texto = document.createElement('p');
+        texto.className = 'pista__texto';
+        texto.textContent = estado.texto;
+        cuerpo.replaceChildren(texto);
+        continue;
+      }
+
+      const lineas = contenidoPista(estado.clave, operadorDelDia()).map(({ etiqueta, valor }) => {
+        const linea = document.createElement('p');
+        linea.className = 'pista__valor';
+        if (etiqueta) {
+          const nombre = document.createElement('span');
+          nombre.className = 'pista__etiqueta';
+          nombre.textContent = etiqueta;
+          linea.append(nombre, valor);
+        } else {
+          linea.textContent = valor;
+        }
+        return linea;
+      });
+      cuerpo.replaceChildren(...lineas);
+    }
+  }
+
+  document.addEventListener('r6sdle:intento', dibujarPistas);
+  dibujarPistas();
+</script>
+
+<style>
+  .pistas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--espacio-4);
+    width: 100%;
+  }
+
+  .pista {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-3);
+    min-height: 120px;
+    padding: var(--espacio-4);
+    background-color: var(--color-superficie);
+    border: var(--borde-fino);
+    border-radius: var(--radio-lg);
+  }
+
+  .pista--bloqueada {
+    color: var(--color-texto-tenue);
+    border-style: dashed;
+  }
+
+  .pista--desbloqueada {
+    border-color: var(--color-naranja);
+    box-shadow: 0 0 14px rgba(245, 165, 36, 0.18);
+  }
+
+  .pista__encabezado {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-2);
+  }
+
+  .pista__icono {
+    display: inline-flex;
+    color: var(--color-texto-tenue);
+  }
+
+  .pista--desbloqueada .pista__icono {
+    color: var(--color-naranja);
+  }
+
+  .pista__titulo {
+    font-size: var(--texto-lg);
+    text-transform: uppercase;
+    color: inherit;
+  }
+
+  .pista--desbloqueada .pista__titulo {
+    color: var(--color-texto);
+  }
+
+  .pista__cuerpo {
+    flex: 1;
+  }
+
+  .pista__cuerpo :global(.pista__texto) {
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-sm);
+    letter-spacing: 0.06em;
+  }
+
+  .pista__cuerpo :global(.pista__valor) {
+    font-size: var(--texto-lg);
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--color-naranja);
+  }
+
+  .pista__cuerpo :global(.pista__etiqueta) {
+    display: block;
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-texto-tenue);
+  }
+
+  .pista__progreso {
+    height: 3px;
+    overflow: hidden;
+    background-color: var(--color-borde);
+    border-radius: 2px;
+  }
+
+  .pista__barra {
+    display: block;
+    height: 100%;
+    background-color: var(--color-naranja);
+  }
+
+  @media (max-width: 560px) {
+    .pistas {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
