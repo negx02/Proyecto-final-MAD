@@ -1,11 +1,40 @@
 ---
+// HU-23 · Título de la partida e instrucciones (Vista 2)
+import { numeroOperativo } from '../utils/diario.js';
 ---
 
 <section class="hero-clasico">
-  <div class="hero-clasico__insignia"></div>
-  <div class="hero-clasico__titulo"></div>
-  <div class="hero-clasico__instrucciones"></div>
+  <div class="hero-clasico__insignia">
+    <span class="hero-clasico__punto" aria-hidden="true"></span>
+    <span class="etiqueta-mono">
+      Misión diaria clasificada //
+      <span class="hero-clasico__operativo">Operativo #<span id="hero-clasico-operativo">{numeroOperativo()}</span></span>
+    </span>
+  </div>
+
+  <h1 class="hero-clasico__titulo">
+    ¡Adivina el operador de hoy de <span class="hero-clasico__destacado">Rainbow Six Siege</span>!
+  </h1>
+
+  <p class="hero-clasico__instrucciones">
+    Ingresa el indicativo de un operador para desplegar su matriz de inteligencia. Utiliza los códigos de
+    color tácticos para triangular al objetivo.
+  </p>
 </section>
+
+<script>
+  // Mismo cálculo que la Vista 1; se recalcula en el navegador para usar la fecha local del jugador
+  import { numeroOperativo } from '../utils/diario.js';
+
+  const elementoOperativo = document.getElementById('hero-clasico-operativo');
+
+  function pintarOperativo() {
+    if (elementoOperativo) elementoOperativo.textContent = String(numeroOperativo());
+  }
+
+  pintarOperativo();
+  setInterval(pintarOperativo, 60 * 1000);
+</script>
 
 <style>
   .hero-clasico {
@@ -19,16 +48,65 @@
   }
 
   .hero-clasico__insignia {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-2);
     min-height: 28px;
+    padding: var(--espacio-1) var(--espacio-4);
+    background-color: var(--color-naranja-tenue);
+    border: 1px solid var(--color-naranja);
+    border-radius: 999px;
+  }
+
+  .hero-clasico__insignia .etiqueta-mono {
+    color: var(--color-naranja);
+  }
+
+  .hero-clasico__operativo {
+    white-space: nowrap;
+  }
+
+  .hero-clasico__punto {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-naranja);
+    border-radius: 50%;
+    box-shadow: var(--brillo-naranja);
   }
 
   .hero-clasico__titulo {
-    min-height: 64px;
+    max-width: 900px;
+    font-size: var(--texto-2xl);
+    letter-spacing: 0.06em;
+    color: var(--color-texto);
+  }
+
+  .hero-clasico__destacado {
+    color: var(--color-naranja);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
   }
 
   .hero-clasico__instrucciones {
     min-height: 48px;
     width: 100%;
     max-width: 640px;
+    color: var(--color-texto-suave);
+  }
+
+  @media (max-width: 480px) {
+    .hero-clasico__insignia {
+      border-radius: var(--radio-lg);
+    }
+
+    .hero-clasico__insignia .etiqueta-mono {
+      letter-spacing: 0.1em;
+    }
+
+    .hero-clasico__titulo {
+      font-size: var(--texto-xl);
+    }
   }
 </style>
