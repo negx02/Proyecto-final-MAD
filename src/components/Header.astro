@@ -24,7 +24,7 @@ const { subtitulo = 'Tactical Intel v2.4', activo } = Astro.props;
 <style>
   .header {
     width: 100%;
-    height: 64px;
+    min-height: 64px;
     background-color: var(--color-fondo-alt);
     border-bottom: var(--borde-fino);
   }
@@ -36,9 +36,9 @@ const { subtitulo = 'Tactical Intel v2.4', activo } = Astro.props;
     gap: var(--espacio-6);
     width: 100%;
     max-width: var(--ancho-maximo);
-    height: 100%;
+    min-height: 64px;
     margin-inline: auto;
-    padding-inline: var(--espacio-6);
+    padding-inline: var(--margen-lateral);
   }
 
   .header__marca {
@@ -70,6 +70,7 @@ const { subtitulo = 'Tactical Intel v2.4', activo } = Astro.props;
     font-family: var(--fuente-titulo);
     font-size: var(--texto-xl);
     font-weight: 700;
+    line-height: 1;
     border-radius: var(--radio);
     transition: box-shadow 0.15s ease;
   }
@@ -118,5 +119,46 @@ const { subtitulo = 'Tactical Intel v2.4', activo } = Astro.props;
 
   .marca-enlace:hover .marca-logo {
     box-shadow: var(--brillo-naranja);
+  }
+
+  .marca-etiqueta,
+  .marca-subtitulo {
+    white-space: nowrap;
+  }
+
+  /* HU-24: tableta */
+  @media (max-width: 1024px) {
+    .header__contenido {
+      gap: var(--espacio-4);
+    }
+  }
+
+  /* HU-24: celular — la etiqueta baja debajo del nombre en vez de partirse */
+  @media (max-width: 480px) {
+    /* si la marca y el nav no caben en una fila, el nav baja sin ocultarse */
+    .header__contenido {
+      flex-wrap: wrap;
+      gap: var(--espacio-1) var(--espacio-3);
+      padding-block: var(--espacio-2);
+    }
+
+    .marca-enlace {
+      gap: var(--espacio-2);
+    }
+
+    .marca-logo {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+    }
+
+    .marca-fila {
+      flex-wrap: wrap;
+      row-gap: 2px;
+    }
+
+    .marca-nombre {
+      font-size: var(--texto-base);
+    }
   }
 </style>

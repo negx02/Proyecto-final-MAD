@@ -147,5 +147,19 @@
     letter-spacing: 0.08em;
     color: var(--color-cian);
   }
+  /* HU-24: celular — la insignia puede ocupar dos líneas sin verse como cápsula alta */
+  @media (max-width: 480px) {
+    .hero__insignia {
+      border-radius: var(--radio-lg);
+    }
+
+    .hero__insignia .etiqueta-mono {
+      letter-spacing: 0.1em;
+    }
+
+    .hero__titulo {
+      min-height: auto;
+    }
+  }
 </style>
  

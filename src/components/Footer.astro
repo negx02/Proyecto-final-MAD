@@ -37,7 +37,7 @@ const asuntoBug = encodeURIComponent('Reporte de bug R6SDLE');
     max-width: var(--ancho-maximo);
     min-height: 44px;
     margin-inline: auto;
-    padding-inline: var(--espacio-6);
+    padding-inline: var(--margen-lateral);
     padding-block: var(--espacio-3);
   }
 
@@ -98,7 +98,32 @@ const asuntoBug = encodeURIComponent('Reporte de bug R6SDLE');
     text-align: right;
   }
 
-  @media (max-width: 720px) {
+  /* HU-24: tableta — estado y enlaces en una fila, aviso legal debajo */
+  @media (max-width: 1024px) {
+    .footer__contenido {
+      flex-wrap: wrap;
+      row-gap: var(--espacio-2);
+    }
+
+    .footer__estado,
+    .footer__enlaces {
+      flex: 0 1 auto;
+    }
+
+    .footer__enlaces {
+      flex-wrap: wrap;
+      gap: var(--espacio-2) var(--espacio-6);
+    }
+
+    .footer__legal {
+      flex-basis: 100%;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+  /* HU-24: celular — todo en columna y centrado */
+  @media (max-width: 480px) {
     .footer__contenido {
       flex-direction: column;
       gap: var(--espacio-3);
@@ -108,6 +133,7 @@ const asuntoBug = encodeURIComponent('Reporte de bug R6SDLE');
     .footer__estado,
     .footer__enlaces,
     .footer__legal {
+      flex-basis: auto;
       justify-content: center;
       text-align: center;
     }
