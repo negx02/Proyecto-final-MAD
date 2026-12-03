@@ -99,6 +99,15 @@ import { COLUMNAS } from '../utils/matriz.js';
     fila.className = 'fila';
     fila.dataset.intento = String(numero);
     fila.append(crearCeldaOperador(operador, numero), ...describirFila(comparacion, operador).map(crearCelda));
+
+    // HU-21 · La fila acertada se marca con «Objetivo exacto»
+    if (comparacion.acierto) {
+      fila.classList.add('fila--acertada');
+      const marca = document.createElement('span');
+      marca.className = 'operador__exacto';
+      marca.textContent = 'Objetivo exacto';
+      fila.querySelector('.operador__datos')?.append(marca);
+    }
     return fila;
   }
 
@@ -120,7 +129,7 @@ import { COLUMNAS } from '../utils/matriz.js';
 
   function dibujarIntentosGuardados() {
     if (!cuerpo) return;
-    const ids = leerIntentos();
+    const ids: string[] = leerIntentos();
     const filas = ids
       .map((id, indice) => ({ operador: operadores.find((op) => op.id === id), numero: indice + 1 }))
       .filter((intento): intento is { operador: Operador; numero: number } => Boolean(intento.operador))
@@ -314,5 +323,18 @@ import { COLUMNAS } from '../utils/matriz.js';
   .matriz :global(.celda--incorrecto) {
     color: var(--color-incorrecto);
     background-color: var(--color-incorrecto-fondo);
+  }
+
+  /* HU-21: fila acertada */
+  .matriz :global(.operador__exacto) {
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-naranja);
+  }
+
+  .matriz :global(.fila--acertada > .operador) {
+    background-color: var(--color-naranja-tenue);
   }
 </style>

@@ -45,6 +45,8 @@
   import { soloLetras, normalizarTexto, filtrarOperadores } from '../utils/busqueda.js';
   import { operadores, buscarOperador, ponerImagenOperador } from '../utils/operators.js';
   import { leerIntentos, registrarIntento } from '../utils/intentos.js';
+  import { operadorDelDia } from '../utils/objetivo.js';
+  import { estadoPartida } from '../utils/resultado.js';
 
   type Operador = (typeof operadores)[number];
 
@@ -159,10 +161,27 @@
     }
   }
 
+  // ───── Fin de la partida ─────
+
+  function partidaTerminada() {
+    return estadoPartida(leerIntentos(), operadorDelDia()).estado !== 'en-curso';
+  }
+
+  function bloquearSiTermino() {
+    if (!campo || !partidaTerminada()) return;
+    const boton = formulario?.querySelector<HTMLButtonElement>('.busqueda__boton');
+    campo.disabled = true;
+    campo.value = '';
+    campo.placeholder = 'Partida terminada';
+    if (boton) boton.disabled = true;
+    cerrarLista();
+    mostrarMensaje('Partida terminada. No se aceptan más intentos.');
+  }
+
   // ───── Registrar intento ─────
 
   function intentar(operador: Operador) {
-    if (!campo) return;
+    if (!campo || partidaTerminada()) return;
     if (!registrarIntento(operador.id)) {
       mostrarMensaje(`Ya intentaste con ${operador.alias}.`, 'error');
       return;
@@ -174,6 +193,7 @@
     campo.value = '';
     cerrarLista();
     campo.focus();
+    bloquearSiTermino();
   }
 
   // ───── Campo de texto ─────
@@ -280,6 +300,8 @@
     }
     intentar(operador);
   });
+
+  bloquearSiTermino();
 </script>
 
 <style>
@@ -533,5 +555,11 @@
     .busqueda__lista :global(.sugerencia__accion) {
       letter-spacing: 0.06em;
     }
+  }
+
+  .busqueda__campo:disabled,
+  .busqueda__boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
   }
 </style>

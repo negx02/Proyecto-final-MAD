@@ -1,0 +1,174 @@
+---
+
+---
+
+<section class="resultado" aria-live="polite">
+  <article class="mensaje mensaje--victoria" id="resultado-victoria" hidden>
+    <span class="mensaje__escudo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+        <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3z" />
+        <path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round" />
+      </svg>
+    </span>
+    <div class="mensaje__contenido">
+      <div class="mensaje__encabezado">
+        <h2 class="mensaje__titulo">¡Operador neutralizado y descubierto!</h2>
+        <span class="mensaje__etiqueta" id="victoria-intentos"></span>
+      </div>
+      <p class="mensaje__operador" id="victoria-operador"></p>
+      <p class="mensaje__detalle" id="victoria-detalle"></p>
+      <p class="mensaje__rotacion">Próxima rotación en <span id="victoria-cuenta">--:--:--</span></p>
+    </div>
+  </article>
+
+  <article class="mensaje mensaje--derrota" id="resultado-derrota" hidden>
+    <img class="mensaje__imagen" id="derrota-imagen" width="96" height="160" alt="" />
+    <div class="mensaje__contenido">
+      <h2 class="mensaje__titulo">Operativo fallido: se agotaron tus intentos</h2>
+      <p class="mensaje__operador">El operador era <strong id="derrota-nombre"></strong></p>
+      <p class="mensaje__detalle" id="derrota-detalle"></p>
+      <p class="mensaje__rotacion">Próxima rotación en <span id="derrota-cuenta">--:--:--</span></p>
+    </div>
+  </article>
+</section>
+
+<script>
+  import { operadorDelDia } from '../utils/objetivo.js';
+  import { leerIntentos } from '../utils/intentos.js';
+  import { estadoPartida, textoIntentos } from '../utils/resultado.js';
+  import { registrarAcierto, reiniciarRacha } from '../utils/racha.js';
+  import { cuentaRegresiva } from '../utils/diario.js';
+  import { ponerImagenOperador } from '../utils/operators.js';
+
+  const pieza = (id: string) => document.getElementById(id) as HTMLElement;
+  const victoria = pieza('resultado-victoria');
+  const derrota = pieza('resultado-derrota');
+
+  function pintar() {
+    const objetivo = operadorDelDia();
+    const { estado, intentos } = estadoPartida(leerIntentos(), objetivo);
+
+    victoria.hidden = estado !== 'victoria';
+    derrota.hidden = estado !== 'derrota';
+
+    const detalle = `Unidad: ${objetivo.unidad} · ${objetivo.organizacion}`;
+
+    if (estado === 'victoria') {
+      pieza('victoria-intentos').textContent = textoIntentos(intentos);
+      pieza('victoria-operador').textContent = `${objetivo.nombreReal} «${objetivo.alias}»`;
+      pieza('victoria-detalle').textContent = detalle;
+    }
+
+    if (estado === 'derrota') {
+      ponerImagenOperador(pieza('derrota-imagen') as HTMLImageElement, objetivo);
+      pieza('derrota-nombre').textContent = `${objetivo.nombreReal} «${objetivo.alias}»`;
+      pieza('derrota-detalle').textContent = detalle;
+    }
+    return estado;
+  }
+
+  function pintarCuenta() {
+    const cuenta = cuentaRegresiva();
+    pieza('victoria-cuenta').textContent = cuenta;
+    pieza('derrota-cuenta').textContent = cuenta;
+  }
+
+  
+  document.addEventListener('r6sdle:intento', () => {
+    const estado = pintar();
+    if (estado === 'victoria') registrarAcierto();
+    else if (estado === 'derrota') reiniciarRacha();
+  });
+
+  pintar();
+  pintarCuenta();
+  setInterval(pintarCuenta, 1000);
+</script>
+
+<style>
+  .resultado {
+    width: 100%;
+  }
+
+  .mensaje {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-6);
+    padding: var(--espacio-4) var(--espacio-6);
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-naranja);
+    border-radius: var(--radio-lg);
+  }
+
+  /* Sin esto, display:flex le gana al atributo hidden */
+  .mensaje[hidden] {
+    display: none;
+  }
+
+  .mensaje--derrota {
+    border-color: var(--color-incorrecto);
+  }
+
+  .mensaje__escudo {
+    flex-shrink: 0;
+    color: var(--color-naranja);
+  }
+
+  .mensaje__imagen {
+    flex-shrink: 0;
+    width: 96px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .mensaje__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-1);
+  }
+
+  .mensaje__encabezado {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--espacio-3);
+  }
+
+  .mensaje__titulo {
+    font-size: var(--texto-xl);
+    text-transform: uppercase;
+    color: var(--color-naranja);
+  }
+
+  .mensaje--derrota .mensaje__titulo {
+    color: var(--color-incorrecto);
+  }
+
+  .mensaje__etiqueta {
+    padding: 0 var(--espacio-2);
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-naranja);
+    background-color: var(--color-naranja-tenue);
+    border-radius: var(--radio);
+  }
+
+  .mensaje__operador {
+    font-size: var(--texto-lg);
+    color: var(--color-texto);
+  }
+
+  .mensaje__detalle,
+  .mensaje__rotacion {
+    font-family: var(--fuente-mono);
+    font-size: var(--texto-xs);
+    letter-spacing: 0.1em;
+    color: var(--color-texto-suave);
+  }
+
+  .mensaje__rotacion span {
+    color: var(--color-cian);
+  }
+</style>
