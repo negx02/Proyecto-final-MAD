@@ -1,4 +1,5 @@
 # R6SDLE
+**Sitio publicado:** https://proyecto-final-mad.pages.dev
 
 Juego diario para adivinar operadores de Rainbow Six Siege, construido con Astro y JavaScript.
 
