@@ -5,6 +5,7 @@ import HeroClasico from '../components/HeroClasico.astro';
 import MatrizDeduccion from '../components/MatrizDeduccion.astro';
 import PistasClasico from '../components/PistasClasico.astro';
 import MensajeResultado from '../components/MensajeResultado.astro';
+import LeyendaTelemetria from '../components/LeyendaTelemetria.astro';
 ---
 
 <BaseLayout
@@ -26,7 +27,9 @@ import MensajeResultado from '../components/MensajeResultado.astro';
     <div class="clasico__resultado">
       <MensajeResultado />
     </div>
-    <div class="clasico__telemetria"></div>
+    <div class="clasico__telemetria">
+      <LeyendaTelemetria />
+    </div>
   </main>
 </BaseLayout>
 
@@ -48,7 +51,4 @@ import MensajeResultado from '../components/MensajeResultado.astro';
     min-height: 64px;
   }
 
-  .clasico__telemetria {
-    min-height: 120px;
-  }
 </style>
